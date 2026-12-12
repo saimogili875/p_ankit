@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.playwright-profile/
+data/last-dry-run.png

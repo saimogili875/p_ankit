@@ -1,0 +1,6 @@
+.DS_Store
+ankit_reso/
+automation/node_modules/
+automation/dist/
+automation/.playwright-profile/
+automation/data/last-dry-run.png

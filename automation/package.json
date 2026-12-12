@@ -1,0 +1,20 @@
+{
+  "name": "adept-eduverse-question-automation",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript automation for entering single mathematics questions into Adept Eduverse admin panel",
+  "private": true,
+  "scripts": {
+    "enter-question": "tsx question-entry.ts",
+    "enter-question:live": "DRY_RUN=false tsx question-entry.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

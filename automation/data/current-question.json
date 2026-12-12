@@ -1,0 +1,17 @@
+{
+  "chapter": "Binomial Theorem",
+  "course": "JEE Mains and Advanced",
+  "batch": "Dropper",
+  "question_number": "A-2",
+  "difficulty": "Easy",
+  "question_type": "single_correct",
+  "question": "The total number of distinct terms in the expansion of $(x+a)^{100} + (x-a)^{100}$ after simplification is:",
+  "options": {
+    "A": "50",
+    "B": "202",
+    "C": "51",
+    "D": "None of these"
+  },
+  "correct_answer": "C",
+  "solution": "Using the binomial expansion:\n$$(x+a)^{100} = \\sum_{r=0}^{100} \\binom{100}{r} x^{100-r} a^r$$\n$$(x-a)^{100} = \\sum_{r=0}^{100} (-1)^r \\binom{100}{r} x^{100-r} a^r$$\nAdding both expansions, all odd $r$ terms cancel out and only even $r$ terms ($r = 0, 2, 4, \\dots, 100$) remain.\nTotal number of distinct terms $= \\frac{100}{2} + 1 = 51$."
+}
