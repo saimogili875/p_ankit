@@ -1,0 +1,71 @@
+{
+  "questionId": "d878c44c-2d1d-466d-aeee-644f18b3847f",
+  "question_number": "Comp-2-Q6",
+  "capturedAt": "2026-12-12T16:58:45.953Z",
+  "before": {
+    "id": "d878c44c-2d1d-466d-aeee-644f18b3847f",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "The coefficient of x^98 in (x−1)(x−2)···(x−100) is:",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "The coefficient is the degree-2 elementary symmetric sum in 1,...,100. Since (Σi)²=Σi²+2Σ(i·j), the result is 1/2[(Σi)²−Σi²].",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "SINGLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "1af7e43b-a9d2-42f8-aee8-24472f77cc77",
+        "option_text": "1²+2²+...+100²",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "b4ca5a23-3797-40db-85ce-f7bcdc9c00b4",
+        "option_text": "(1+2+...+100)²−(1²+2²+...+100²)",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "edaa70f7-2955-41d8-8732-a2fc5af0c2c8",
+        "option_text": "1/2[(1+2+...+100)²−(1²+2²+...+100²)]",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "e970fd24-3659-4c0d-af57-6f8131deedef",
+        "option_text": "None of these",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:24:24.195886Z",
+    "updated_at": "2026-12-12T16:24:24.195901Z"
+  },
+  "intended": {
+    "question_text": "The coefficient of $x^{98}$ in $(x-1)(x-2)\\cdots(x-100)$ is:",
+    "solution_text": "1. By Vieta's formulas, the coefficient of $x^{98}$ in $\\prod_{k=1}^{100} (x - k)$ is the sum of all pairwise products $\\sum_{1 \\le i < j \\le 100} i \\cdot j$.\n2. Use the algebraic identity:\n$$\\left(\\sum_{i=1}^{100} i\\right)^2 = \\sum_{i=1}^{100} i^2 + 2\\sum_{1 \\le i < j \\le 100} i \\cdot j$$\n3. Solve for $\\sum_{1 \\le i < j \\le 100} i \\cdot j$:\n$$\\sum_{1 \\le i < j \\le 100} i \\cdot j = \\frac{1}{2}\\left[(1 + 2 + \\dots + 100)^2 - (1^2 + 2^2 + \\dots + 100^2)\\right]$$\n4. Correct answer: Option C.",
+    "options": {
+      "A": "$1^2 + 2^2 + \\dots + 100^2$",
+      "B": "$(1 + 2 + \\dots + 100)^2 - (1^2 + 2^2 + \\dots + 100^2)$",
+      "C": "$\\frac{1}{2}\\left[(1 + 2 + \\dots + 100)^2 - (1^2 + 2^2 + \\dots + 100^2)\\right]$",
+      "D": "None of these"
+    }
+  }
+}

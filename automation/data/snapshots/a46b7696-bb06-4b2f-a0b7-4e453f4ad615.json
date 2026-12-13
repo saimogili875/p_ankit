@@ -1,0 +1,71 @@
+{
+  "questionId": "a46b7696-bb06-4b2f-a0b7-4e453f4ad615",
+  "question_number": "Comp-2-Q4",
+  "capturedAt": "2026-12-12T16:57:37.161Z",
+  "before": {
+    "id": "a46b7696-bb06-4b2f-a0b7-4e453f4ad615",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "The coefficient of x^8 in (2+x)^2(3+x)^3(4+x)^4 must be:",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "The source answer key marks option D (29). The coefficient is the sum of contributions obtained by taking all but one x-term from the three factors; check the printed page image when entering to preserve the exact original expression.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "SINGLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "26c9d170-34eb-4e3b-97a0-abb96ce7c04b",
+        "option_text": "26",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "af474c9d-4ef7-41ac-a139-e99b506887ba",
+        "option_text": "27",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "54e6d718-1209-41d6-8f93-5f490f8f5ae3",
+        "option_text": "28",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "583536a2-95f0-4dd9-93b3-f1fce50f0704",
+        "option_text": "29",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:23:57.666059Z",
+    "updated_at": "2026-12-12T16:23:57.666076Z"
+  },
+  "intended": {
+    "question_text": "The coefficient of $x^8$ in $(2+x)^2(3+x)^3(4+x)^4$ must be:",
+    "solution_text": "1. The total degree of $(2+x)^2(3+x)^3(4+x)^4$ is $2 + 3 + 4 = 9$, and the leading coefficient of $x^9$ is $1$.\n2. To form $x^8$, pick $x$ from $8$ linear factors and the constant term from the remaining $1$ factor, so the coefficient of $x^8$ is the sum of the constants:\n$$2 + 2 + 3 + 3 + 3 + 4 + 4 + 4 + 4$$\n3. Calculate the sum: $2(2) + 3(3) + 4(4) = 4 + 9 + 16 = 29$.\n4. Correct answer: Option D ($29$).",
+    "options": {
+      "A": "$26$",
+      "B": "$27$",
+      "C": "$28$",
+      "D": "$29$"
+    }
+  }
+}

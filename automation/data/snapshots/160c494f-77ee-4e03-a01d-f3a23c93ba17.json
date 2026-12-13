@@ -1,0 +1,71 @@
+{
+  "questionId": "160c494f-77ee-4e03-a01d-f3a23c93ba17",
+  "question_number": "Part-III-5",
+  "capturedAt": "2026-12-12T17:01:56.384Z",
+  "before": {
+    "id": "160c494f-77ee-4e03-a01d-f3a23c93ba17",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "Let a_n=1000^n/n! for n∈N. For which n is a_n greatest?",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "The ratio a_(n+1)/a_n=1000/(n+1). The sequence increases up to n=999, has equal values at n=999 and n=1000, and decreases afterward. Thus C and D are correct.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "MULTIPLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "0f26651b-3caf-4119-8aa7-292d4c6f3bbe",
+        "option_text": "997",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "9fbaa19a-2552-477e-800f-aa09cab3f638",
+        "option_text": "998",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "738b68fa-5790-4ec4-8a54-fcb6b0116f24",
+        "option_text": "999",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "0f442c4b-2ebf-426b-9071-985ce9716804",
+        "option_text": "1000",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:26:36.980403Z",
+    "updated_at": "2026-12-12T16:26:36.980421Z"
+  },
+  "intended": {
+    "question_text": "Let $a_n = \\frac{1000^n}{n!}$ for $n \\in \\mathbb{N}$. For which $n$ is $a_n$ greatest?",
+    "solution_text": "1. Compute the ratio of consecutive terms:\n$$\\frac{a_{n+1}}{a_n} = \\frac{1000^{n+1}/(n+1)!}{1000^n/n!} = \\frac{1000}{n+1}$$\n2. For $n < 999$, $\\frac{1000}{n+1} > 1$, so $a_n$ is strictly increasing.\n3. At $n = 999$, $\\frac{a_{1000}}{a_{999}} = \\frac{1000}{1000} = 1$, so $a_{999} = a_{1000}$. For $n \\ge 1000$, the ratio is $< 1$ and $a_n$ decreases.\n4. Thus $a_n$ attains its maximum at both $n = 999$ and $n = 1000$. Correct options: C and D.",
+    "options": {
+      "A": "$997$",
+      "B": "$998$",
+      "C": "$999$",
+      "D": "$1000$"
+    }
+  }
+}

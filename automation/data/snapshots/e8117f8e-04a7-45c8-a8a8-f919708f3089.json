@@ -1,0 +1,45 @@
+{
+  "questionId": "e8117f8e-04a7-45c8-a8a8-f919708f3089",
+  "question_number": "Integer-11",
+  "capturedAt": "2026-12-12T16:59:18.322Z",
+  "before": {
+    "id": "e8117f8e-04a7-45c8-a8a8-f919708f3089",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "Find the number of values of r satisfying C(39,3r−1)−C(39,r²)=C(39,r²−1)−C(39,3r).",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "Apply C(n,k)=C(n,n−k) and compare the lower indices. The source answer key gives two admissible values of r.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "NUMERICAL",
+    "numerical_lower_bound": "2.0000",
+    "numerical_upper_bound": "2.0000",
+    "options": [
+      {
+        "id": "03d887ce-56fc-4c61-b6ca-cc284512e0ba",
+        "option_text": "2",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:25:17.852195Z",
+    "updated_at": "2026-12-12T16:25:17.852215Z"
+  },
+  "intended": {
+    "question_text": "Find the number of values of $r$ satisfying $\\binom{39}{3r-1} - \\binom{39}{r^2} = \\binom{39}{r^2-1} - \\binom{39}{3r}$.",
+    "solution_text": "1. Rearrange terms and apply Pascal's identity $\\binom{n}{k} + \\binom{n}{k-1} = \\binom{n+1}{k}$:\n$$\\binom{39}{3r} + \\binom{39}{3r-1} = \\binom{39}{r^2} + \\binom{39}{r^2-1} \\implies \\binom{40}{3r} = \\binom{40}{r^2}$$\n2. Using $\\binom{40}{a} = \\binom{40}{b} \\implies a = b$ or $a + b = 40$, we get $r^2 = 3r$ or $r^2 + 3r = 40$.\n3. Solving gives $r \\in \\{0, 3\\}$ and $r \\in \\{5, -8\\}$. Checking domain $1 \\le 3r \\le 39$ and $1 \\le r^2 \\le 39$ leaves only $r = 3$ and $r = 5$.\n4. Hence there are $2$ valid values of $r$.",
+    "options": {}
+  }
+}

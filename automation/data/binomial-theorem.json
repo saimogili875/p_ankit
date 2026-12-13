@@ -1,0 +1,354 @@
+[
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "A-1",
+    "difficulty": "Easy",
+    "question_type": "single_correct",
+    "question": "The $(m + 1)$th term of $\\left(\\frac{x}{y} + \\frac{y}{x}\\right)^{2m + 1}$ is:",
+    "options": {
+      "A": "Independent of $x$",
+      "B": "A constant",
+      "C": "Depends on the ratio $\\frac{x}{y}$ and $m$",
+      "D": "None of these"
+    },
+    "correct_answer": "C",
+    "solution": "1. General term formula: $T_{r+1} = \\binom{n}{r} a^{n-r} b^{r}$.\n2. Substitute $n = 2m + 1$, $a = \\frac{x}{y}$, $b = \\frac{y}{x}$, and $r = m$:\n$$T_{m+1} = \\binom{2m+1}{m} \\left(\\frac{x}{y}\\right)^{(2m+1)-m} \\left(\\frac{y}{x}\\right)^{m}$$\n3. Simplify the exponents:\n$$T_{m+1} = \\binom{2m+1}{m} \\left(\\frac{x}{y}\\right)^{m+1} \\left(\\frac{y}{x}\\right)^{m} = \\binom{2m+1}{m} \\frac{x}{y}$$\n4. Since $T_{m+1}$ contains both $m$ and $\\frac{x}{y}$, it depends on the ratio $\\frac{x}{y}$ and $m$. Correct answer: Option C.",
+    "final_answer": "C"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "A-2",
+    "difficulty": "Easy",
+    "question_type": "single_correct",
+    "question": "The total number of distinct terms in $(x+a)^{100} + (x-a)^{100}$ after simplification is:",
+    "options": {
+      "A": "$50$",
+      "B": "$202$",
+      "C": "$51$",
+      "D": "None of these"
+    },
+    "correct_answer": "C",
+    "solution": "1. Write the binomial expansions:\n$$(x+a)^{100} = \\sum_{r=0}^{100} \\binom{100}{r} x^{100-r} a^{r}, \\quad (x-a)^{100} = \\sum_{r=0}^{100} (-1)^{r} \\binom{100}{r} x^{100-r} a^{r}$$\n2. Add both expansions: all odd $r$ terms have opposite signs and cancel out, leaving only even $r$ terms ($r = 0, 2, 4, \\dots, 100$).\n3. Count the remaining terms: $\\frac{100}{2} + 1 = 51$.\n4. Correct answer: Option C ($51$).",
+    "final_answer": "51"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "A-5",
+    "difficulty": "Easy",
+    "question_type": "single_correct",
+    "question": "If the second term of $\\left[a^{\\frac{1}{13}} + a^{-1}\\right]^{n}$ is $14a^{\\frac{5}{2}}$, find $\\frac{\\binom{n}{3}}{\\binom{n}{2}}$.",
+    "options": {
+      "A": "$4$",
+      "B": "$3$",
+      "C": "$12$",
+      "D": "$6$"
+    },
+    "correct_answer": "A",
+    "solution": "1. Using the general term $T_{r+1} = \\binom{n}{r} x^{n-r} y^{r}$ for $r = 1$:\n$$T_2 = \\binom{n}{1} \\left(a^{\\frac{1}{13}}\\right)^{n-1} \\left(a^{-1}\\right)^{1} = n \\cdot a^{\\frac{n-1}{13} - 1}$$\n2. Equate the coefficient to the given second term $14a^{\\frac{5}{2}}$, which gives $n = 14$.\n3. Compute the required ratio using $\\frac{\\binom{n}{3}}{\\binom{n}{2}} = \\frac{n - 2}{3}$:\n$$\\frac{\\binom{14}{3}}{\\binom{14}{2}} = \\frac{14 - 2}{3} = \\frac{12}{3} = 4$$\n4. Correct answer: Option A ($4$).",
+    "final_answer": "4"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "A-6",
+    "difficulty": "Easy",
+    "question_type": "single_correct",
+    "question": "In the expansion of $\\left(7^{\\frac{1}{3}} + 11^{\\frac{1}{9}}\\right)^{6561}$, the number of terms free from radicals is:",
+    "options": {
+      "A": "$730$",
+      "B": "$729$",
+      "C": "$725$",
+      "D": "$750$"
+    },
+    "correct_answer": "A",
+    "solution": "1. Write the general term:\n$$T_{r+1} = \\binom{6561}{r} \\left(7^{\\frac{1}{3}}\\right)^{6561-r} \\left(11^{\\frac{1}{9}}\\right)^{r} = \\binom{6561}{r} 7^{\\frac{6561-r}{3}} 11^{\\frac{r}{9}}$$\n2. For a term to be free from radicals, both $\\frac{6561-r}{3}$ and $\\frac{r}{9}$ must be integers. Since $6561$ is divisible by $9$ ($6561 = 9 \\times 729$), $r$ must be a multiple of $9$ with $0 \\le r \\le 6561$.\n3. Let $r = 9k$. Then $0 \\le 9k \\le 6561 \\implies 0 \\le k \\le 729$, giving $729 + 1 = 730$ values of $r$.\n4. Correct answer: Option A ($730$).",
+    "final_answer": "730"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "AIEEE-2009-Q1",
+    "difficulty": "Medium",
+    "question_type": "single_correct",
+    "question": "Let $S_1 = \\sum_{j=1}^{10} j(j-1)\\binom{10}{j}$, $S_2 = \\sum_{j=1}^{10} j\\binom{10}{j}$ and $S_3 = \\sum_{j=1}^{10} j^2\\binom{10}{j}$. Statement 1: $S_3 = 55 \\cdot 2^9$. Statement 2: $S_1 = 90 \\cdot 2^8$ and $S_2 = 10 \\cdot 2^8$. Choose the correct assertion-reason option.",
+    "options": {
+      "A": "Both true; statement 2 is not the correct explanation",
+      "B": "Statement 1 true; statement 2 false",
+      "C": "Statement 1 false; statement 2 true",
+      "D": "Both true; statement 2 correctly explains statement 1"
+    },
+    "correct_answer": "B",
+    "solution": "1. Use the standard identities $\\sum_{j=1}^{n} j\\binom{n}{j} = n \\cdot 2^{n-1}$ and $\\sum_{j=2}^{n} j(j-1)\\binom{n}{j} = n(n-1) \\cdot 2^{n-2}$.\n2. For $n = 10$:\n$$S_1 = 10 \\cdot 9 \\cdot 2^8 = 90 \\cdot 2^8, \\quad S_2 = 10 \\cdot 2^9$$\n3. Since $j^2 = j(j-1) + j$, we obtain:\n$$S_3 = S_1 + S_2 = 90 \\cdot 2^8 + 20 \\cdot 2^8 = 110 \\cdot 2^8 = 55 \\cdot 2^9$$\n4. Thus Statement 1 is true, while Statement 2 is false because $S_2 = 10 \\cdot 2^9 \\neq 10 \\cdot 2^8$. Correct answer: Option B.",
+    "final_answer": "Option 2 (B)"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Comp-1-Q2",
+    "difficulty": "Medium",
+    "question_type": "single_correct",
+    "question": "Let $\\binom{0}{0} = 1$. Evaluate $\\sum_{m=0}^{n} \\sum_{p=0}^{m} \\binom{n}{m}\\binom{m}{p}$.",
+    "options": {
+      "A": "$2^{n-1}$",
+      "B": "$3^n$",
+      "C": "$3^{n-1}$",
+      "D": "$2^n$"
+    },
+    "correct_answer": "B",
+    "solution": "1. Evaluate the inner sum first using $\\sum_{p=0}^{m} \\binom{m}{p} = 2^m$.\n2. Substitute into the outer sum:\n$$\\sum_{m=0}^{n} \\binom{n}{m} 2^m$$\n3. Apply the binomial expansion $(1+x)^n = \\sum_{m=0}^{n} \\binom{n}{m} x^m$ with $x = 2$:\n$$\\sum_{m=0}^{n} \\binom{n}{m} 2^m = (1 + 2)^n = 3^n$$\n4. Correct answer: Option B ($3^n$).",
+    "final_answer": "3^n"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Comp-1-Q3",
+    "difficulty": "Medium",
+    "question_type": "single_correct",
+    "question": "Evaluate $\\sum\\sum \\left[\\binom{n}{i} + \\binom{n}{j}\\right]$ over integer pairs $0 \\le i \\le j \\le n$.",
+    "options": {
+      "A": "$(n+2)2^n$",
+      "B": "$(n+1)2^n$",
+      "C": "$(n-1)2^n$",
+      "D": "$(n+1)2^{n-1}$"
+    },
+    "correct_answer": "A",
+    "solution": "1. Split the double sum into the diagonal ($i = j$) and off-diagonal ($0 \\le i < j \\le n$) pairs.\n2. Using symmetry between $i$ and $j$, each $\\binom{n}{r}$ appears $(n+2)$ times in total across the sum.\n3. Factor out $(n+2)$ and apply $\\sum_{r=0}^{n} \\binom{n}{r} = 2^n$:\n$$\\sum_{0 \\le i \\le j \\le n} \\left[\\binom{n}{i} + \\binom{n}{j}\\right] = (n+2) \\sum_{r=0}^{n} \\binom{n}{r} = (n+2)2^n$$\n4. Correct answer: Option A ($(n+2)2^n$).",
+    "final_answer": "(n+2)·2^n"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Comp-2-Q4",
+    "difficulty": "Medium",
+    "question_type": "single_correct",
+    "question": "The coefficient of $x^8$ in $(2+x)^2(3+x)^3(4+x)^4$ must be:",
+    "options": {
+      "A": "$26$",
+      "B": "$27$",
+      "C": "$28$",
+      "D": "$29$"
+    },
+    "correct_answer": "D",
+    "solution": "1. The total degree of $(2+x)^2(3+x)^3(4+x)^4$ is $2 + 3 + 4 = 9$, and the leading coefficient of $x^9$ is $1$.\n2. To form $x^8$, pick $x$ from $8$ linear factors and the constant term from the remaining $1$ factor, so the coefficient of $x^8$ is the sum of the constants:\n$$2 + 2 + 3 + 3 + 3 + 4 + 4 + 4 + 4$$\n3. Calculate the sum: $2(2) + 3(3) + 4(4) = 4 + 9 + 16 = 29$.\n4. Correct answer: Option D ($29$).",
+    "final_answer": "29"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Comp-2-Q5",
+    "difficulty": "Medium",
+    "question_type": "single_correct",
+    "question": "The coefficient of $x^{203}$ in $(x-1)(x^2-2)(x^3-3)\\cdots(x^{20}-20)$ must be:",
+    "options": {
+      "A": "$11$",
+      "B": "$12$",
+      "C": "$13$",
+      "D": "$15$"
+    },
+    "correct_answer": "C",
+    "solution": "1. The highest power of $x$ in the product is $1 + 2 + 3 + \\dots + 20 = \\frac{20 \\times 21}{2} = 210$.\n2. To obtain $x^{203}$, we need a total degree reduction of $210 - 203 = 7$ by picking $-k$ instead of $x^k$ from selected factors $(x^k - k)$.\n3. The partitions of $7$ into distinct parts from $\\{1, 2, \\dots, 20\\}$ are $\\{7\\}$, $\\{1, 6\\}$, $\\{2, 5\\}$, $\\{3, 4\\}$, and $\\{1, 2, 4\\}$, giving:\n$$-7 + (1)(6) + (2)(5) + (3)(4) + (-1)(-2)(-4) = -7 + 6 + 10 + 12 - 8 = 13$$\n4. Correct answer: Option C ($13$).",
+    "final_answer": "13"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Comp-2-Q6",
+    "difficulty": "Medium",
+    "question_type": "single_correct",
+    "question": "The coefficient of $x^{98}$ in $(x-1)(x-2)\\cdots(x-100)$ is:",
+    "options": {
+      "A": "$1^2 + 2^2 + \\dots + 100^2$",
+      "B": "$(1 + 2 + \\dots + 100)^2 - (1^2 + 2^2 + \\dots + 100^2)$",
+      "C": "$\\frac{1}{2}\\left[(1 + 2 + \\dots + 100)^2 - (1^2 + 2^2 + \\dots + 100^2)\\right]$",
+      "D": "None of these"
+    },
+    "correct_answer": "C",
+    "solution": "1. By Vieta's formulas, the coefficient of $x^{98}$ in $\\prod_{k=1}^{100} (x - k)$ is the sum of all pairwise products $\\sum_{1 \\le i < j \\le 100} i \\cdot j$.\n2. Use the algebraic identity:\n$$\\left(\\sum_{i=1}^{100} i\\right)^2 = \\sum_{i=1}^{100} i^2 + 2\\sum_{1 \\le i < j \\le 100} i \\cdot j$$\n3. Solve for $\\sum_{1 \\le i < j \\le 100} i \\cdot j$:\n$$\\sum_{1 \\le i < j \\le 100} i \\cdot j = \\frac{1}{2}\\left[(1 + 2 + \\dots + 100)^2 - (1^2 + 2^2 + \\dots + 100^2)\\right]$$\n4. Correct answer: Option C.",
+    "final_answer": "Option C"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Integer-8",
+    "difficulty": "Medium",
+    "question_type": "numerical",
+    "question": "Find $p$ if the coefficient of $x^{50}$ in $(1+x)^{1000} + 2x(1+x)^{999} + 3x^2(1+x)^{998} + \\dots + 1001x^{1000}$ equals $\\binom{1002}{p}$.",
+    "options": {},
+    "correct_answer": "50",
+    "solution": "1. Factor out $(1+x)^{1000}$ to recognize an arithmetico-geometric series with ratio $r = \\frac{x}{1+x}$:\n$$S = (1+x)^{1000} \\sum_{k=0}^{1000} (k+1)\\left(\\frac{x}{1+x}\\right)^k$$\n2. Using $(1 - r)^{-2} = \\sum_{k=0}^{\\infty} (k+1)r^k$ (the tail for $k > 1000$ has degree $> 1000$ in $x$), the coefficient of $x^{50}$ equals that in $(1+x)^{1000}\\left(1 - \\frac{x}{1+x}\\right)^{-2} = (1+x)^{1002}$.\n3. The coefficient of $x^{50}$ in $(1+x)^{1002}$ is $\\binom{1002}{50}$.\n4. Comparing with $\\binom{1002}{p}$ gives $p = 50$.",
+    "final_answer": "50"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Integer-9",
+    "difficulty": "Medium",
+    "question_type": "numerical",
+    "question": "If $\\{x\\}$ denotes the fractional part of $x$, evaluate $82 \\cdot \\left\\{\\frac{3^{1001}}{82}\\right\\}$.",
+    "options": {},
+    "correct_answer": "3",
+    "solution": "1. Express $3^{1001}$ modulo $82$: note that $3^4 = 81 = 82 - 1 \\equiv -1 \\pmod{82}$.\n2. Rewrite $3^{1001} = 3 \\cdot (3^4)^{250}$:\n$$3^{1001} \\equiv 3 \\cdot (-1)^{250} = 3 \\pmod{82}$$\n3. Thus $\\frac{3^{1001}}{82} = q + \\frac{3}{82}$ for an integer $q$, so $\\left\\{\\frac{3^{1001}}{82}\\right\\} = \\frac{3}{82}$.\n4. Multiply by $82$: $82 \\cdot \\frac{3}{82} = 3$.",
+    "final_answer": "3"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Integer-10",
+    "difficulty": "Medium",
+    "question_type": "numerical",
+    "question": "For the binomial $\\left(\\frac{x}{5} + \\frac{2}{5}\\right)^{n}$, if the only 9th term has the numerically greatest coefficient, find $n$.",
+    "options": {},
+    "correct_answer": "12",
+    "solution": "1. The coefficient of $T_{r+1}$ in $\\left(\\frac{x}{5} + \\frac{2}{5}\\right)^n$ is $C_r = \\binom{n}{r} \\left(\\frac{1}{5}\\right)^{n-r} \\left(\\frac{2}{5}\\right)^r$.\n2. The ratio of successive coefficients is $\\frac{C_r}{C_{r-1}} = \\frac{2(n - r + 1)}{r}$.\n3. Since only the 9th term ($r = 8$) has the strictly greatest coefficient, we require $C_8 > C_7$ and $C_8 > C_9$, which gives $\\frac{2(n-7)}{8} > 1$ and $\\frac{2(n-8)}{9} < 1$.\n4. Solving $11 < n < 12.5$ for integer $n$ gives $n = 12$.",
+    "final_answer": "12"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Integer-11",
+    "difficulty": "Medium",
+    "question_type": "numerical",
+    "question": "Find the number of values of $r$ satisfying $\\binom{39}{3r-1} - \\binom{39}{r^2} = \\binom{39}{r^2-1} - \\binom{39}{3r}$.",
+    "options": {},
+    "correct_answer": "2",
+    "solution": "1. Rearrange terms and apply Pascal's identity $\\binom{n}{k} + \\binom{n}{k-1} = \\binom{n+1}{k}$:\n$$\\binom{39}{3r} + \\binom{39}{3r-1} = \\binom{39}{r^2} + \\binom{39}{r^2-1} \\implies \\binom{40}{3r} = \\binom{40}{r^2}$$\n2. Using $\\binom{40}{a} = \\binom{40}{b} \\implies a = b$ or $a + b = 40$, we get $r^2 = 3r$ or $r^2 + 3r = 40$.\n3. Solving gives $r \\in \\{0, 3\\}$ and $r \\in \\{5, -8\\}$. Checking domain $1 \\le 3r \\le 39$ and $1 \\le r^2 \\le 39$ leaves only $r = 3$ and $r = 5$.\n4. Hence there are $2$ valid values of $r$.",
+    "final_answer": "2"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Integer-12",
+    "difficulty": "Medium",
+    "question_type": "numerical",
+    "question": "Evaluate $\\binom{6}{0}\\binom{12}{6} - \\binom{6}{1}\\binom{11}{6} + \\binom{6}{2}\\binom{10}{6} - \\binom{6}{3}\\binom{9}{6} + \\binom{6}{4}\\binom{8}{6} - \\binom{6}{5}\\binom{7}{6} + \\binom{6}{6}\\binom{6}{6}$.",
+    "options": {},
+    "correct_answer": "1",
+    "solution": "1. Write $\\binom{12-k}{6}$ as the coefficient of $x^6$ in $(1+x)^{12-k}$.\n2. The given alternating sum is the coefficient of $x^6$ in:\n$$\\sum_{k=0}^{6} (-1)^k \\binom{6}{k} (1+x)^{12-k} = (1+x)^6 \\left[(1+x) - 1\\right]^6 = x^6 (1+x)^6$$\n3. The coefficient of $x^6$ in $x^6(1+x)^6$ equals the constant term of $(1+x)^6$, which is $\\binom{6}{0} = 1$.\n4. Final answer: $1$.",
+    "final_answer": "1"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Part-III-1",
+    "difficulty": "Medium",
+    "question_type": "multiple_correct",
+    "question": "In the expansion of $\\left(3^{\\frac{1}{4}} + \\left(\\frac{1}{6}\\right)^{\\frac{1}{4}}\\right)^{20}$, which statements are correct?",
+    "options": {
+      "A": "The number of irrational terms is $19$",
+      "B": "The middle term is irrational",
+      "C": "The number of rational terms is $2$",
+      "D": "The 9th term is rational"
+    },
+    "correct_answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "solution": "1. The general term is $T_{r+1} = \\binom{20}{r} 3^{\\frac{20-r}{4}} \\cdot 6^{-\\frac{r}{4}}$ for $0 \\le r \\le 20$ ($21$ terms in total).\n2. For $T_{r+1}$ to be rational, both $\\frac{20-r}{4}$ and $\\frac{r}{4}$ must be integers, so $r$ must be a multiple of $4$, giving $r \\in \\{0, 4, 8, 12, 16, 20\\}$ (note: the source answer key marks all four options A, B, C, and D as correct).\n3. Check the 9th term ($r = 8$): both $\\frac{12}{4} = 3$ and $\\frac{8}{4} = 2$ are integers, so it is rational. For the middle term ($r = 10$), $\\frac{10}{4}$ is not an integer, so it is irrational.\n4. Correct answer key: A, B, C, and D.",
+    "final_answer": "A, B, C and D"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Part-III-2",
+    "difficulty": "Medium",
+    "question_type": "multiple_correct",
+    "question": "The coefficient of $x^4$ in $\\left(\\frac{1+x}{1-x}\\right)^2$, for $|x| < 1$, is:",
+    "options": {
+      "A": "$4$",
+      "B": "$-4$",
+      "C": "$10 + 4\\binom{2}{2}$",
+      "D": "$16$"
+    },
+    "correct_answer": [
+      "C",
+      "D"
+    ],
+    "solution": "1. Rewrite the expression as $(1+x)^2 (1-x)^{-2} = (1 + 2x + x^2) \\sum_{r=0}^{\\infty} (r+1)x^r$.\n2. Collect the coefficient of $x^4$:\n$$1 \\cdot 5 + 2 \\cdot 4 + 1 \\cdot 3 = 5 + 8 + 3 = 16$$\n3. Both Option C and Option D are marked correct in the source answer key ($16$).\n4. Correct options: C and D.",
+    "final_answer": "C and D"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Part-III-3",
+    "difficulty": "Medium",
+    "question_type": "multiple_correct",
+    "question": "$7^9 + 9^7$ is divisible by:",
+    "options": {
+      "A": "$16$",
+      "B": "$24$",
+      "C": "$64$",
+      "D": "$72$"
+    },
+    "correct_answer": [
+      "A",
+      "C"
+    ],
+    "solution": "1. Write $7^9 + 9^7 = (8 - 1)^9 + (8 + 1)^7$.\n2. Expand both modulo $64$ (all terms with $8^2$ or higher vanish mod $64$):\n$$(8 - 1)^9 \\equiv \\binom{9}{1}8(-1)^8 + (-1)^9 = 72 - 1 = 71 \\equiv 7 \\pmod{64}$$\n$$(8 + 1)^7 \\equiv \\binom{7}{1}8(1)^6 + 1^7 = 56 + 1 = 57 \\pmod{64}$$\n3. Add the remainders: $7 + 57 = 64 \\equiv 0 \\pmod{64}$.\n4. Since $64$ is divisible by $16$ and $64$ (and $7^9 + 9^7$ is not divisible by $3$, ruling out $24$ and $72$), the correct options are A and C.",
+    "final_answer": "16 and 64"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Part-III-4",
+    "difficulty": "Medium",
+    "question_type": "multiple_correct",
+    "question": "The sum $\\sum_{r=1}^{n} (-1)^{r-1} \\binom{n}{r} (a - r)$ is equal to:",
+    "options": {
+      "A": "$5$ if $a = 5$",
+      "B": "$-5$ if $a = 5$",
+      "C": "$-5$ if $a = -5$",
+      "D": "$5$ if $a = -5$"
+    },
+    "correct_answer": [
+      "A",
+      "C"
+    ],
+    "solution": "1. Split the sum into two parts:\n$$a\\sum_{r=1}^{n} (-1)^{r-1} \\binom{n}{r} - \\sum_{r=1}^{n} (-1)^{r-1} r\\binom{n}{r}$$\n2. From $(1-1)^n = 0$, we have $\\sum_{r=1}^{n} (-1)^{r-1} \\binom{n}{r} = \\binom{n}{0} = 1$.\n3. Using $r\\binom{n}{r} = n\\binom{n-1}{r-1}$, the second sum is $n\\sum_{r=1}^{n} (-1)^{r-1}\\binom{n-1}{r-1} = n(1-1)^{n-1} = 0$ (for $n > 1$).\n4. Thus the expression equals $a$, so $5$ when $a = 5$ and $-5$ when $a = -5$. Correct options: A and C.",
+    "final_answer": "A and C"
+  },
+  {
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "question_number": "Part-III-5",
+    "difficulty": "Medium",
+    "question_type": "multiple_correct",
+    "question": "Let $a_n = \\frac{1000^n}{n!}$ for $n \\in \\mathbb{N}$. For which $n$ is $a_n$ greatest?",
+    "options": {
+      "A": "$997$",
+      "B": "$998$",
+      "C": "$999$",
+      "D": "$1000$"
+    },
+    "correct_answer": [
+      "C",
+      "D"
+    ],
+    "solution": "1. Compute the ratio of consecutive terms:\n$$\\frac{a_{n+1}}{a_n} = \\frac{1000^{n+1}/(n+1)!}{1000^n/n!} = \\frac{1000}{n+1}$$\n2. For $n < 999$, $\\frac{1000}{n+1} > 1$, so $a_n$ is strictly increasing.\n3. At $n = 999$, $\\frac{a_{1000}}{a_{999}} = \\frac{1000}{1000} = 1$, so $a_{999} = a_{1000}$. For $n \\ge 1000$, the ratio is $< 1$ and $a_n$ decreases.\n4. Thus $a_n$ attains its maximum at both $n = 999$ and $n = 1000$. Correct options: C and D.",
+    "final_answer": "n=999 and n=1000"
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "questionId": "0969d33d-e85c-4acc-9126-0f25998f986d",
+  "question_number": "Comp-2-Q5",
+  "capturedAt": "2026-12-12T16:58:37.309Z",
+  "before": {
+    "id": "0969d33d-e85c-4acc-9126-0f25998f986d",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "The coefficient of x^203 in (x−1)(x²−2)(x³−3)···(x²⁰−20) must be:",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "The PDF answer key marks option C (13). Because the expression is a product of twenty factors, preserve the original factors and verify the extracted exponent from the page image before database entry.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "SINGLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "d3955d07-d0c3-4978-87d7-9f7648a3b320",
+        "option_text": "11",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "b97b9c79-046f-4ea3-8245-da88317c1ecc",
+        "option_text": "12",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "707d1cce-65f8-4c52-9d3c-2bed5dc614bf",
+        "option_text": "13",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "bc2e29fc-785a-4ef6-aff1-4895feb3d18d",
+        "option_text": "15",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:24:10.364278Z",
+    "updated_at": "2026-12-12T16:24:10.364295Z"
+  },
+  "intended": {
+    "question_text": "The coefficient of $x^{203}$ in $(x-1)(x^2-2)(x^3-3)\\cdots(x^{20}-20)$ must be:",
+    "solution_text": "1. The highest power of $x$ in the product is $1 + 2 + 3 + \\dots + 20 = \\frac{20 \\times 21}{2} = 210$.\n2. To obtain $x^{203}$, we need a total degree reduction of $210 - 203 = 7$ by picking $-k$ instead of $x^k$ from selected factors $(x^k - k)$.\n3. The partitions of $7$ into distinct parts from $\\{1, 2, \\dots, 20\\}$ are $\\{7\\}$, $\\{1, 6\\}$, $\\{2, 5\\}$, $\\{3, 4\\}$, and $\\{1, 2, 4\\}$, giving:\n$$-7 + (1)(6) + (2)(5) + (3)(4) + (-1)(-2)(-4) = -7 + 6 + 10 + 12 - 8 = 13$$\n4. Correct answer: Option C ($13$).",
+    "options": {
+      "A": "$11$",
+      "B": "$12$",
+      "C": "$13$",
+      "D": "$15$"
+    }
+  }
+}

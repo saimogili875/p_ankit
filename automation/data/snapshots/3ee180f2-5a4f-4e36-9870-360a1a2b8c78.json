@@ -1,0 +1,71 @@
+{
+  "questionId": "3ee180f2-5a4f-4e36-9870-360a1a2b8c78",
+  "question_number": "Part-III-3",
+  "capturedAt": "2026-12-12T17:00:49.402Z",
+  "before": {
+    "id": "3ee180f2-5a4f-4e36-9870-360a1a2b8c78",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "7^9+9^7 is divisible by:",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "Modulo 64, 7^4≡1 and 9^8≡1, so 7^9≡7 and 9^7≡57. Their sum is 64. Thus it is divisible by 64 and 16, but not by 24 or 72.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "MULTIPLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "df2a9fad-a6d2-4daa-975a-7e95fc03163d",
+        "option_text": "16",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "38d3b4dd-111e-45c6-8379-b5bd7c232a90",
+        "option_text": "24",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "0a88f03b-80a8-4d66-8ec1-749237d8011c",
+        "option_text": "64",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "bbcc3dff-bce6-4b3e-a24e-1586ea9ba442",
+        "option_text": "72",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:26:10.167766Z",
+    "updated_at": "2026-12-12T16:26:10.167817Z"
+  },
+  "intended": {
+    "question_text": "$7^9 + 9^7$ is divisible by:",
+    "solution_text": "1. Write $7^9 + 9^7 = (8 - 1)^9 + (8 + 1)^7$.\n2. Expand both modulo $64$ (all terms with $8^2$ or higher vanish mod $64$):\n$$(8 - 1)^9 \\equiv \\binom{9}{1}8(-1)^8 + (-1)^9 = 72 - 1 = 71 \\equiv 7 \\pmod{64}$$\n$$(8 + 1)^7 \\equiv \\binom{7}{1}8(1)^6 + 1^7 = 56 + 1 = 57 \\pmod{64}$$\n3. Add the remainders: $7 + 57 = 64 \\equiv 0 \\pmod{64}$.\n4. Since $64$ is divisible by $16$ and $64$ (and $7^9 + 9^7$ is not divisible by $3$, ruling out $24$ and $72$), the correct options are A and C.",
+    "options": {
+      "A": "$16$",
+      "B": "$24$",
+      "C": "$64$",
+      "D": "$72$"
+    }
+  }
+}

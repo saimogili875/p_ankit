@@ -1,0 +1,177 @@
+[
+  {
+    "index": 1,
+    "question_number": "A-2",
+    "chapter": "Binomial Theorem",
+    "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Add Question' })\n",
+    "failedAt": "2026-12-12T15:44:30.171Z"
+  },
+  {
+    "index": 1,
+    "question_number": "A-2",
+    "chapter": "Binomial Theorem",
+    "error": "Post-save validation failed: expected rendered .katex on saved question card.",
+    "failedAt": "2026-12-12T15:47:41.629Z"
+  },
+  {
+    "index": 2,
+    "question_number": "A-5",
+    "chapter": "Binomial Theorem",
+    "error": "page.waitForFunction: Timeout 15000ms exceeded.",
+    "failedAt": "2026-12-12T16:08:01.982Z"
+  },
+  {
+    "index": 2,
+    "question_number": "A-5",
+    "chapter": "Binomial Theorem",
+    "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for getByRole('heading', { name: 'New Question: Pick Course > Class > Subject > Chapter' }).locator('xpath=ancestor::div[contains(@class,\"max-w-2xl\")]').locator('div.grid button').first() to be visible\n",
+    "failedAt": "2026-12-12T16:16:14.918Z"
+  },
+  {
+    "index": 2,
+    "question_number": "A-5",
+    "chapter": "Binomial Theorem",
+    "error": "Post-save validation failed: option A is not marked correct on card.",
+    "failedAt": "2026-12-12T16:17:10.057Z"
+  },
+  {
+    "index": 1,
+    "question_number": "A-2",
+    "chapter": "Binomial Theorem",
+    "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('div.space-y-3 > div.p-4.rounded-xl').first().getByRole('button', { name: 'Edit' })\n",
+    "failedAt": "2026-12-12T16:48:33.283Z"
+  },
+  {
+    "index": 1,
+    "question_number": "A-2",
+    "chapter": "Binomial Theorem",
+    "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('div.space-y-3 > div.p-4.rounded-xl').first().getByRole('button', { name: 'Edit' })\n",
+    "failedAt": "2026-12-12T16:51:49.070Z"
+  },
+  {
+    "index": 1,
+    "question_number": "A-2",
+    "chapter": "Binomial Theorem",
+    "error": "[AUDIT FAILED] A-5: qOk=false, sOk=false, tOk=true, dOk=true",
+    "failedAt": "2026-12-12T16:52:42.863Z"
+  },
+  {
+    "index": 2,
+    "question_number": "A-5",
+    "chapter": "Binomial Theorem",
+    "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('div.space-y-3 > div.p-4.rounded-xl').filter({ hasText: 'If the second term of' }).first() to be visible\n",
+    "failedAt": "2026-12-12T16:53:46.676Z"
+  },
+  {
+    "index": 5,
+    "question_number": "Comp-1-Q2",
+    "chapter": "Binomial Theorem",
+    "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation.",
+    "failedAt": "2026-12-12T16:56:59.889Z"
+  },
+  {
+    "index": 7,
+    "question_number": "Comp-2-Q4",
+    "chapter": "Binomial Theorem",
+    "error": "Post-save validation failed: expected rendered .katex on saved question card.",
+    "failedAt": "2026-12-12T16:57:53.645Z"
+  },
+  {
+    "index": 16,
+    "question_number": "Part-III-2",
+    "chapter": "Binomial Theorem",
+    "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('div.space-y-3 > div.p-4.rounded-xl').filter({ hasText: 'The coefficient of' }).filter({ has: locator('.katex') }).first() to be visible\n",
+    "failedAt": "2026-12-12T17:00:19.010Z"
+  },
+  {
+    "index": 17,
+    "question_number": "Part-III-3",
+    "chapter": "Binomial Theorem",
+    "error": "Modal record mismatch for 3ee180f2-5a4f-4e36-9870-360a1a2b8c78: modal text does not match fetched DB record.",
+    "failedAt": "2026-12-12T17:00:52.285Z"
+  },
+  {
+    "index": 18,
+    "question_number": "Part-III-4",
+    "chapter": "Binomial Theorem",
+    "error": "Modal record mismatch for 03b1aea1-ad16-45ac-ace4-00ae5deda3f4: modal text does not match fetched DB record.",
+    "failedAt": "2026-12-12T17:01:26.872Z"
+  },
+  {
+    "index": 19,
+    "question_number": "Part-III-5",
+    "chapter": "Binomial Theorem",
+    "error": "Modal record mismatch for 160c494f-77ee-4e03-a01d-f3a23c93ba17: modal text does not match fetched DB record.",
+    "failedAt": "2026-12-12T17:01:57.971Z"
+  },
+  {
+    "index": 1,
+    "question_number": "DE-P1-Q2",
+    "chapter": "Differential Equation",
+    "error": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for getByRole('heading', { name: 'New Question: Pick Course > Class > Subject > Chapter' }) to be visible\n",
+    "failedAt": "2026-12-13T05:20:38.409Z"
+  },
+  {
+    "index": 11,
+    "question_number": "DE-PN-Q2",
+    "chapter": "Differential Equation",
+    "error": "Post-save validation failed: expected rendered .katex on saved question card.",
+    "failedAt": "2026-12-13T05:24:19.248Z"
+  },
+  {
+    "index": 0,
+    "question_number": "LIM-SC-01",
+    "chapter": "Limits Continuity Derivability",
+    "error": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for getByRole('heading', { name: 'New Question: Pick Course > Class > Subject > Chapter' }) to be visible\n",
+    "failedAt": "2026-12-13T05:34:57.948Z"
+  },
+  {
+    "index": 2,
+    "question_number": "LIM-SC-03",
+    "chapter": "Limits Continuity Derivability",
+    "error": "Post-save validation failed: option B is not marked correct on card.",
+    "failedAt": "2026-12-13T05:36:13.600Z"
+  },
+  {
+    "index": 0,
+    "question_number": "AOD-01",
+    "chapter": "Application of Derivative",
+    "error": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for getByRole('heading', { name: 'New Question: Pick Course > Class > Subject > Chapter' }) to be visible\n",
+    "failedAt": "2026-12-13T05:47:35.607Z"
+  },
+  {
+    "index": 0,
+    "question_number": "AOD-01",
+    "chapter": "Application of Derivative",
+    "error": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for getByRole('heading', { name: 'New Question: Pick Course > Class > Subject > Chapter' }) to be visible\n",
+    "failedAt": "2026-12-13T05:51:09.039Z"
+  },
+  {
+    "index": 3,
+    "question_number": "MATDET_004",
+    "chapter": "Determinant and Matrices",
+    "error": "Post-save validation failed: option A is not marked correct on card.",
+    "failedAt": "2026-12-13T06:21:35.559Z"
+  },
+  {
+    "index": 4,
+    "question_number": "MATDET_005",
+    "chapter": "Determinant and Matrices",
+    "error": "Post-save validation failed: option A is not marked correct on card.",
+    "failedAt": "2026-12-13T06:22:43.037Z"
+  },
+  {
+    "index": 5,
+    "question_number": "MATDET_006",
+    "chapter": "Determinant and Matrices",
+    "error": "Post-save validation failed: option A is not marked correct on card.",
+    "failedAt": "2026-12-13T06:25:25.622Z"
+  },
+  {
+    "index": 9,
+    "question_number": "MOD_010",
+    "chapter": "Method of Differentiation",
+    "error": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for getByRole('heading', { name: 'New Question: Pick Course > Class > Subject > Chapter' }) to be visible\n",
+    "failedAt": "2026-12-13T06:49:18.455Z"
+  }
+]

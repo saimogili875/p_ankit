@@ -1,0 +1,11 @@
+{
+  "completedIds": [
+    "PC_001"
+  ],
+  "pendingIds": [],
+  "failedIds": [],
+  "lastSuccessfulUpdate": "PC_001",
+  "currentBatch": 1,
+  "authStatus": "authenticated",
+  "updatedAt": "2026-12-13T07:19:10.167Z"
+}

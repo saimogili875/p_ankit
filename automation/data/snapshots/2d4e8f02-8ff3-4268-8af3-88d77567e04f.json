@@ -1,0 +1,71 @@
+{
+  "questionId": "2d4e8f02-8ff3-4268-8af3-88d77567e04f",
+  "question_number": "Part-III-2",
+  "capturedAt": "2026-12-12T16:59:56.736Z",
+  "before": {
+    "id": "2d4e8f02-8ff3-4268-8af3-88d77567e04f",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "The coefficient of x^4 in ((1+x)/(1−x))^2, for |x|<1, is:",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "Expand as (1+2x+x²)(1−x)^−2. The x⁴ coefficient is 5+2·4+3=16. Both C and D equal 16.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "MULTIPLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "f1aab21d-db1b-42b8-83e3-75d3f405eb62",
+        "option_text": "4",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "18bd390e-af5b-466b-ac07-c1399136708c",
+        "option_text": "−4",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "e0115b2b-4e81-4822-8ff0-6c0c0df907e9",
+        "option_text": "10+4C(2,2)",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "c9d2da1e-43c8-436b-be4e-039b6292431b",
+        "option_text": "16",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:25:57.008252Z",
+    "updated_at": "2026-12-12T16:25:57.008274Z"
+  },
+  "intended": {
+    "question_text": "The coefficient of $x^4$ in $\\left(\\frac{1+x}{1-x}\\right)^2$, for $|x| < 1$, is:",
+    "solution_text": "1. Rewrite the expression as $(1+x)^2 (1-x)^{-2} = (1 + 2x + x^2) \\sum_{r=0}^{\\infty} (r+1)x^r$.\n2. Collect the coefficient of $x^4$:\n$$1 \\cdot 5 + 2 \\cdot 4 + 1 \\cdot 3 = 5 + 8 + 3 = 16$$\n3. Both Option C and Option D are marked correct in the source answer key ($16$).\n4. Correct options: C and D.",
+    "options": {
+      "A": "$4$",
+      "B": "$-4$",
+      "C": "$10 + 4\\binom{2}{2}$",
+      "D": "$16$"
+    }
+  }
+}

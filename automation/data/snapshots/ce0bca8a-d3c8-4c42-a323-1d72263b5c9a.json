@@ -1,0 +1,45 @@
+{
+  "questionId": "ce0bca8a-d3c8-4c42-a323-1d72263b5c9a",
+  "question_number": "Integer-12",
+  "capturedAt": "2026-12-12T16:59:27.242Z",
+  "before": {
+    "id": "ce0bca8a-d3c8-4c42-a323-1d72263b5c9a",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "Evaluate C(6,0)C(12,6)−C(6,1)C(11,6)+C(6,2)C(10,6)−C(6,3)C(9,6)+C(6,4)C(8,6)−C(6,5)C(7,6)+C(6,6)C(6,6).",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "Use the alternating binomial identity for the sum. The source answer key gives 1.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "NUMERICAL",
+    "numerical_lower_bound": "1.0000",
+    "numerical_upper_bound": "1.0000",
+    "options": [
+      {
+        "id": "42cfd6b9-9ccd-4f25-96fe-842a851fb114",
+        "option_text": "1",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:25:29.856953Z",
+    "updated_at": "2026-12-12T16:25:29.856971Z"
+  },
+  "intended": {
+    "question_text": "Evaluate $\\binom{6}{0}\\binom{12}{6} - \\binom{6}{1}\\binom{11}{6} + \\binom{6}{2}\\binom{10}{6} - \\binom{6}{3}\\binom{9}{6} + \\binom{6}{4}\\binom{8}{6} - \\binom{6}{5}\\binom{7}{6} + \\binom{6}{6}\\binom{6}{6}$.",
+    "solution_text": "1. Write $\\binom{12-k}{6}$ as the coefficient of $x^6$ in $(1+x)^{12-k}$.\n2. The given alternating sum is the coefficient of $x^6$ in:\n$$\\sum_{k=0}^{6} (-1)^k \\binom{6}{k} (1+x)^{12-k} = (1+x)^6 \\left[(1+x) - 1\\right]^6 = x^6 (1+x)^6$$\n3. The coefficient of $x^6$ in $x^6(1+x)^6$ equals the constant term of $(1+x)^6$, which is $\\binom{6}{0} = 1$.\n4. Final answer: $1$.",
+    "options": {}
+  }
+}

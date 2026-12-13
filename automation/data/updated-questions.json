@@ -1,0 +1,182 @@
+[
+  {
+    "fingerprint": "df230fedb9ab061723469be10048a68174e1f6cd8f17db47b3a1e14a06240d45",
+    "questionId": "470f5bf3-16a3-41c5-ad1f-2e2aea2d7d91",
+    "question_number": "A-1",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:40:18.714Z"
+  },
+  {
+    "fingerprint": "1baa574b064d0296736fab6d33811e097b5fea32418d4b585f670e7bb2837c0e",
+    "questionId": "02cf8620-9523-437b-80c6-b28e0cf5cdee",
+    "question_number": "A-2",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:52:39.687Z"
+  },
+  {
+    "fingerprint": "645085c8721a33a62464d9ab171424199a3266295a713eb298b8bb5a6224bbeb",
+    "questionId": "c893af5a-d28f-4e7b-b2c4-4e1d1488b589",
+    "question_number": "A-5",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:56:40.904Z"
+  },
+  {
+    "fingerprint": "e9c014cbd19f421e3b49420179d5182ef686c92052c70f2375c527422e9e6c55",
+    "questionId": "9283c464-f644-461d-9634-34110de22492",
+    "question_number": "A-6",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:56:49.529Z"
+  },
+  {
+    "fingerprint": "9929e11560cda674179d4fca924e3c085ebdd98fcbb294ca4e1293c0c52d3724",
+    "questionId": "f7669ff0-4594-49a1-bb52-8b3cede39751",
+    "question_number": "AIEEE-2009-Q1",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:56:58.752Z"
+  },
+  {
+    "fingerprint": "3faf3d8d9b5de5f2aecb008553cd6a236e5cf9369b4f5eeb5c41180efa32f15d",
+    "questionId": "61744940-c9a1-4516-a0b9-d26f193ac473",
+    "question_number": "Comp-1-Q2",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:57:26.733Z"
+  },
+  {
+    "fingerprint": "9ca589cc0b8a64471e4e0e45887346ca68b036ed9aaef41cb9497a7488f9b6bf",
+    "questionId": "2ecbecde-51cc-4b25-aeb7-7b7b9638fe6e",
+    "question_number": "Comp-1-Q3",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:57:35.559Z"
+  },
+  {
+    "fingerprint": "9f40e38d519581e0ae7bfe345318997cac55c1801b5c479e60e32c825d23f24d",
+    "questionId": "a46b7696-bb06-4b2f-a0b7-4e453f4ad615",
+    "question_number": "Comp-2-Q4",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:58:35.917Z"
+  },
+  {
+    "fingerprint": "061eb57117d601230b8d2006e4ba26e7c6672c71e3205785dbe3fcd0546adbca",
+    "questionId": "0969d33d-e85c-4acc-9126-0f25998f986d",
+    "question_number": "Comp-2-Q5",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:58:45.034Z"
+  },
+  {
+    "fingerprint": "5ef30e28aecb1ce7033cc59b02545d4db4a291ff2afbab46f2308f70a18dfb5c",
+    "questionId": "d878c44c-2d1d-466d-aeee-644f18b3847f",
+    "question_number": "Comp-2-Q6",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:58:53.499Z"
+  },
+  {
+    "fingerprint": "593e0f6e6dae4cb51c8036fdbb956c896cbb43681e4ec8648b6a5149f8f73b8a",
+    "questionId": "2adc3e16-dd6d-4c07-adeb-ff543004439f",
+    "question_number": "Integer-8",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:59:01.310Z"
+  },
+  {
+    "fingerprint": "fb1f6efae4f5d299d37bb3e65618eeac289b766d49be503acdac3e1e9baab0d2",
+    "questionId": "1601d20c-e9ba-4746-a14c-77ef987bd5b6",
+    "question_number": "Integer-9",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:59:08.983Z"
+  },
+  {
+    "fingerprint": "73f401ca3f792dc71772729f5be3d764fe5639c1c1fcf5f5981ecbf493fd8cc3",
+    "questionId": "3d7e3fb4-ff46-45c6-9d79-5a0a3808a365",
+    "question_number": "Integer-10",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:59:16.940Z"
+  },
+  {
+    "fingerprint": "12ea97c89aa9531e0109c86cbd851f834582fef506f3f68e9c7322b031f33ad1",
+    "questionId": "e8117f8e-04a7-45c8-a8a8-f919708f3089",
+    "question_number": "Integer-11",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:59:25.862Z"
+  },
+  {
+    "fingerprint": "4201c259426f3a3ee3b28beb5b5b356d565cd89f48c54b97a60466051225f334",
+    "questionId": "ce0bca8a-d3c8-4c42-a323-1d72263b5c9a",
+    "question_number": "Integer-12",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:59:46.918Z"
+  },
+  {
+    "fingerprint": "05ba9e03623fef10a0ec1b362c58ead1546316fd39e76a95d5d3e2fcb65bc87d",
+    "questionId": "a3ea3545-0aae-4c87-b966-d715124e1f12",
+    "question_number": "Part-III-1",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:59:55.302Z"
+  },
+  {
+    "fingerprint": "2de817735caf8995a05b3f8f07dd61393aa12946028c99fdb6c030371b034744",
+    "questionId": "2d4e8f02-8ff3-4268-8af3-88d77567e04f",
+    "question_number": "Part-III-2",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T17:00:47.950Z"
+  },
+  {
+    "fingerprint": "6e7c9c4bc8537fb11e44c05a6e1a4a49975ae61dc59e9eb4ab7813b238fc71ab",
+    "questionId": "3ee180f2-5a4f-4e36-9870-360a1a2b8c78",
+    "question_number": "Part-III-3",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T17:01:23.781Z"
+  },
+  {
+    "fingerprint": "3b860e43dfdb5d28b04152f5ad6e1248d54ec9ea950b309ef6004a6f5d35193b",
+    "questionId": "03b1aea1-ad16-45ac-ace4-00ae5deda3f4",
+    "question_number": "Part-III-4",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T17:01:54.819Z"
+  },
+  {
+    "fingerprint": "c702de3d3c0fa25b38ad1addef2c6442c8903ff7e5ce3b241f31de77186a8cf1",
+    "questionId": "160c494f-77ee-4e03-a01d-f3a23c93ba17",
+    "question_number": "Part-III-5",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T17:04:15.562Z"
+  }
+]

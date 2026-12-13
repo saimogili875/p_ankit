@@ -1,6 +1,11 @@
 .DS_Store
+.env
+.env.*
 ankit_reso/
+automation/.env
+automation/.env.*
 automation/node_modules/
 automation/dist/
 automation/.playwright-profile/
 automation/data/last-dry-run.png
+automation/data/last-error.png

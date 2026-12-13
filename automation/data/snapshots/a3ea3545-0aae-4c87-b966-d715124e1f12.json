@@ -1,0 +1,71 @@
+{
+  "questionId": "a3ea3545-0aae-4c87-b966-d715124e1f12",
+  "question_number": "Part-III-1",
+  "capturedAt": "2026-12-12T16:59:47.782Z",
+  "before": {
+    "id": "a3ea3545-0aae-4c87-b966-d715124e1f12",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "In the expansion of (3^(1/4)+(1/6)^(1/4))^20, which statements are correct?",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "The PDF marks all four statements correct. Use the general term and test whether the resulting prime exponents are integers to classify rational and irrational terms. Check the radical typography on the original page before publishing.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "MULTIPLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "971cdbae-32c5-4471-b650-684eb2c151c5",
+        "option_text": "The number of irrational terms is 19",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "6df06c91-5a72-4da4-a7c9-243399e13979",
+        "option_text": "The middle term is irrational",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "74d1d013-abf7-4608-a9f1-b17a7916c776",
+        "option_text": "The number of rational terms is 2",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "5421fbcf-538b-49c1-a2e1-93c0c000f664",
+        "option_text": "The 9th term is rational",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:25:44.192704Z",
+    "updated_at": "2026-12-12T16:25:44.192721Z"
+  },
+  "intended": {
+    "question_text": "In the expansion of $\\left(3^{\\frac{1}{4}} + \\left(\\frac{1}{6}\\right)^{\\frac{1}{4}}\\right)^{20}$, which statements are correct?",
+    "solution_text": "1. The general term is $T_{r+1} = \\binom{20}{r} 3^{\\frac{20-r}{4}} \\cdot 6^{-\\frac{r}{4}}$ for $0 \\le r \\le 20$ ($21$ terms in total).\n2. For $T_{r+1}$ to be rational, both $\\frac{20-r}{4}$ and $\\frac{r}{4}$ must be integers, so $r$ must be a multiple of $4$, giving $r \\in \\{0, 4, 8, 12, 16, 20\\}$ (note: the source answer key marks all four options A, B, C, and D as correct).\n3. Check the 9th term ($r = 8$): both $\\frac{12}{4} = 3$ and $\\frac{8}{4} = 2$ are integers, so it is rational. For the middle term ($r = 10$), $\\frac{10}{4}$ is not an integer, so it is irrational.\n4. Correct answer key: A, B, C, and D.",
+    "options": {
+      "A": "The number of irrational terms is $19$",
+      "B": "The middle term is irrational",
+      "C": "The number of rational terms is $2$",
+      "D": "The 9th term is rational"
+    }
+  }
+}

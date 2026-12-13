@@ -1,0 +1,321 @@
+{
+  "checkedAt": "2026-12-12T17:57:00.943Z",
+  "totalServerQuestions": 29,
+  "existingComplexNumbersInDb": 0,
+  "dropperCourseTitle": "JEE Mains and Advanced - Dropper",
+  "complexNumbersChapterInCourseTree": null,
+  "preview": [
+    {
+      "id": "CN-SC-01",
+      "question_number": "A-1",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "If $z$ is a complex number such that $\\lvert z \\rvert = 4$ and $\\arg(z) = \\frac{5\\pi}{6}$, then $z$ is equal to",
+      "intendedOptions": {
+        "A": "$-2\\sqrt{3} + 2i$",
+        "B": "$2\\sqrt{3} + i$",
+        "C": "$2\\sqrt{3} - 2i$",
+        "D": "$-\\sqrt{3} + i$"
+      },
+      "intendedCorrectAnswer": "A",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-SC-02",
+      "question_number": "A-2",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "The complex numbers $\\sin x + i\\cos 2x$ and $\\cos x - i\\sin 2x$ are conjugate to each other, for",
+      "intendedOptions": {
+        "A": "$x = n\\pi$",
+        "B": "$x = 0$",
+        "C": "$x = \\frac{n\\pi}{2}$",
+        "D": "no value of $x$"
+      },
+      "intendedCorrectAnswer": "D",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-SC-03",
+      "question_number": "A-3",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "The least value of $n$ ($n \\in \\mathbb{N}$), for which $\\left(\\frac{1 + i}{1 - i}\\right)^{n}$ is real, is",
+      "intendedOptions": {
+        "A": "$1$",
+        "B": "$2$",
+        "C": "$3$",
+        "D": "$4$"
+      },
+      "intendedCorrectAnswer": "B",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-SC-04",
+      "question_number": "A-4",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "In G.P. the first term and common ratio are both $\\frac{1}{2}\\left(\\sqrt{3} + i\\right)$, then the modulus of $n$th term is:",
+      "intendedOptions": {
+        "A": "$1$",
+        "B": "$2^{n}$",
+        "C": "$4^{n}$",
+        "D": "$3^{n}$"
+      },
+      "intendedCorrectAnswer": "A",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-SC-05",
+      "question_number": "A-5",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "If $z = (3 + 7i)(p + iq)$, where $p, q \\in \\mathbb{I} - \\{0\\}$, is purely imaginary, then minimum value of $\\lvert z \\rvert^{2}$ is",
+      "intendedOptions": {
+        "A": "$0$",
+        "B": "$58$",
+        "C": "$\\frac{3364}{3}$",
+        "D": "$3364$"
+      },
+      "intendedCorrectAnswer": "D",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-SC-06",
+      "question_number": "A-6",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "If $z = x + iy$ and $z^{\\frac{1}{3}} = a - ib$, then $\\frac{x}{a} - \\frac{y}{b} = k(a^{2} - b^{2})$, where $k =$",
+      "intendedOptions": {
+        "A": "$1$",
+        "B": "$2$",
+        "C": "$3$",
+        "D": "$4$"
+      },
+      "intendedCorrectAnswer": "D",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-SC-07",
+      "question_number": "A-7",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "If $z = \\frac{\\pi}{4}(1 + i)^{4}\\left[\\frac{1 - \\pi i}{\\pi + i} + \\frac{\\pi - i}{1 + \\pi i}\\right]$, then $\\frac{\\lvert z \\rvert}{\\operatorname{amp}(z)}$ equals",
+      "intendedOptions": {
+        "A": "$1$",
+        "B": "$\\pi$",
+        "C": "$3\\pi$",
+        "D": "$4$"
+      },
+      "intendedCorrectAnswer": "D",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-SC-08",
+      "question_number": "A-8",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "The set of values of $a \\in \\mathbb{R}$ for which $x^{2} + i(a - 1)x + 5 = 0$ will have a pair of conjugate imaginary roots is",
+      "intendedOptions": {
+        "A": "$\\mathbb{R}$",
+        "B": "$\\{1\\}$",
+        "C": "$\\{a : a^{2} - 2a + 21 > 0\\}$",
+        "D": "$\\{0\\}$"
+      },
+      "intendedCorrectAnswer": "B",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-SC-09",
+      "question_number": "A-9",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "Let $z$ be a complex number satisfying $z^{3} - (3 + i)z + m + 2i = 0$, where $m \\in \\mathbb{R}$. Suppose the equation has a real root $\\alpha$, then find $\\alpha^{4} + m^{4}$",
+      "intendedOptions": {
+        "A": "$32$",
+        "B": "$16$",
+        "C": "$8$",
+        "D": "$64$"
+      },
+      "intendedCorrectAnswer": "A",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-SC-10",
+      "question_number": "A-10",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "The expression $\\left(\\frac{1 + i\\tan\\alpha}{1 - i\\tan\\alpha}\\right)^{n} - \\frac{1 + i\\tan(n\\alpha)}{1 - i\\tan(n\\alpha)}$ when simplified reduces to:",
+      "intendedOptions": {
+        "A": "zero",
+        "B": "$2\\sin n\\alpha$",
+        "C": "$2\\cos n\\alpha$",
+        "D": "none"
+      },
+      "intendedCorrectAnswer": "A",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-NV-01",
+      "question_number": "1",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "If $a$ and $b$ are positive integers such that $N = (a + ib)^{3} - 107i$ is a positive integer, then find the value of $\\frac{N}{5}$.",
+      "intendedOptions": {},
+      "intendedCorrectAnswer": "39.60",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-NV-02",
+      "question_number": "3",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "If $x = 9^{\\frac{1}{3}} \\cdot 9^{\\frac{1}{9}} \\cdot 9^{\\frac{1}{27}} \\cdots$ (infinite product), $y = 4^{\\frac{1}{3}} \\cdot 4^{-\\frac{1}{9}} \\cdot 4^{\\frac{1}{27}} \\cdots$ (infinite product), and $z = \\sum_{r=1}^{\\infty} (1+i)^{-r}$, and principal argument of $P = (x + yz)$ is $-\\tan^{-1}\\left(\\frac{a}{b}\\right)$, where $a$ and $b$ are co-prime natural numbers, then determine $a^{2} + b^{2}$.",
+      "intendedOptions": {},
+      "intendedCorrectAnswer": "13.00",
+      "solutionStatus": "FLAGGED: y = sqrt(2) gives 3 - i*sqrt(2) rather than rational a/b = 2/3; verify P or y exponent on source PDF"
+    },
+    {
+      "id": "CN-NV-03",
+      "question_number": "4",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "$z_1, z_2 \\in \\mathbb{C}$ and $z_1^{2} + z_2^{2} \\in \\mathbb{R}$; $z_1(z_1^{2} - 3z_2^{2}) = 2$, $z_2(3z_1^{2} - z_2^{2}) = 11$. If $z_1^{2} + z_2^{2} = \\lambda$, then determine $\\lambda$.",
+      "intendedOptions": {},
+      "intendedCorrectAnswer": "25.00",
+      "solutionStatus": "FLAGGED: Independent calculation gives lambda = 5, whereas source key is 25.00 (lambda^2)"
+    },
+    {
+      "id": "CN-NV-04",
+      "question_number": "5",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "Let $\\lvert z \\rvert = 2$ and $w = \\frac{z + 1}{z - 1}$, where $z, w \\in \\mathbb{C}$. If maximum and minimum values of $\\lvert w \\rvert$ are $M$ and $m$ respectively, then find $M + m$.",
+      "intendedOptions": {},
+      "intendedCorrectAnswer": "09.11",
+      "solutionStatus": "FLAGGED: M + m = 10/3 (3.33), whereas source key 09.11 equals M^2 + m^2 = 82/9"
+    },
+    {
+      "id": "CN-NV-05",
+      "question_number": "6",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "A function $f$ is defined by $f(z) = (4 + i)z^{2} + \\alpha z + \\gamma$ for all complex numbers $z$, where $\\alpha$ and $\\gamma$ are complex numbers. If $f(1)$ and $f(i)$ are both real and the smallest possible value of $\\lvert \\alpha \\rvert + \\lvert \\gamma \\rvert$ is $p$, then determine $p$.",
+      "intendedOptions": {},
+      "intendedCorrectAnswer": "01.41",
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-MC-01",
+      "question_number": "1",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "If the biquadratic $x^{4} + ax^{3} + bx^{2} + cx + d = 0$ ($a, b, c, d \\in \\mathbb{R}$) has $4$ non-real roots, two with sum $3 + 4i$ and the other two with product $13 + i$.",
+      "intendedOptions": {
+        "A": "$b = 51$",
+        "B": "$a = -6$",
+        "C": "$c = -70$",
+        "D": "$d = 170$"
+      },
+      "intendedCorrectAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solutionStatus": "FLAGGED: D (d = 170) also holds mathematically, but source key lists A, B, C; check PDF Option D value"
+    },
+    {
+      "id": "CN-MC-02",
+      "question_number": "2",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "The quadratic equation $z^{2} + (p + ip')z + q + iq' = 0$, where $p, p', q, q'$ are all real.",
+      "intendedOptions": {
+        "A": "If the equation has one real root then $q'^{2} - pp'q' + qp'^{2} = 0$.",
+        "B": "If the equation has two equal roots then $pp' = 2q'$.",
+        "C": "If the equation has two equal roots then $p^{2} - p'^{2} = 4q$.",
+        "D": "If the equation has one real root then $p'^{2} - pp'q' + q'^{2} = 0$."
+      },
+      "intendedCorrectAnswer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-MC-03",
+      "question_number": "3",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "The value of $i^{n} + i^{-n}$, for $i = \\sqrt{-1}$ and $n \\in \\mathbb{I}$, is:",
+      "intendedOptions": {
+        "A": "$\\frac{(1+i)^{2n}}{(1-i)^{2n}} + \\frac{(1-i)^{2n}}{(1+i)^{2n}}$",
+        "B": "$\\frac{(1+i)^{2n} + (1-i)^{2n}}{2^{n}}$",
+        "C": "$\\frac{(1+i)^{2n} + (1-i)^{2n}}{(1+i)^{2n}}$",
+        "D": "$\\frac{2^{n}}{(1+i)^{2n}} + \\frac{2^{n}}{(1-i)^{2n}}$"
+      },
+      "intendedCorrectAnswer": [
+        "B",
+        "D"
+      ],
+      "solutionStatus": "Independently solved and verified against source answer key"
+    },
+    {
+      "id": "CN-MC-04",
+      "question_number": "4",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "If $\\operatorname{amp}(z_1 z_2) = 0$ and $\\lvert z_1 \\rvert = \\lvert z_2 \\rvert = 1$, then",
+      "intendedOptions": {
+        "A": "$z_1 + z_2 = 0$",
+        "B": "$z_1 z_2 = 1$",
+        "C": "$z_1 = z_2$",
+        "D": "$z_1 = \\overline{z_2}$"
+      },
+      "intendedCorrectAnswer": [
+        "B",
+        "C"
+      ],
+      "solutionStatus": "FLAGGED: Mathematically B and D (z_1 = conjugate(z_2)) hold, whereas source key lists B and C"
+    },
+    {
+      "id": "CN-MC-05",
+      "question_number": "5",
+      "action": "CREATE_NEW",
+      "matchedDatabaseId": null,
+      "beforeQuestionText": null,
+      "intendedQuestionText": "Let $z_1$ and $z_2$ be two complex numbers such that $(1 - i)z_1 = 2z_2$ and $\\arg(z_1 z_2) = \\frac{\\pi}{2}$, then $\\arg(z_2)$ is equal to",
+      "intendedOptions": {
+        "A": "$\\frac{3\\pi}{8}$",
+        "B": "$\\frac{\\pi}{8}$",
+        "C": "$\\frac{5\\pi}{8}$",
+        "D": "$-\\frac{7\\pi}{8}$"
+      },
+      "intendedCorrectAnswer": [
+        "B",
+        "D"
+      ],
+      "solutionStatus": "Independently solved and verified against source answer key"
+    }
+  ]
+}

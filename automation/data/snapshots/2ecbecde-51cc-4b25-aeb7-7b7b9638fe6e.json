@@ -1,0 +1,71 @@
+{
+  "questionId": "2ecbecde-51cc-4b25-aeb7-7b7b9638fe6e",
+  "question_number": "Comp-1-Q3",
+  "capturedAt": "2026-12-12T16:57:28.816Z",
+  "before": {
+    "id": "2ecbecde-51cc-4b25-aeb7-7b7b9638fe6e",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "Evaluate ΣΣ[C(n,i)+C(n,j)] over integer pairs 0≤i≤j≤n.",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "Separate the double sum into the two binomial-coefficient contributions, count the occurrences of each index, and use ΣC(n,r)=2^n. The PDF answer key marks (n+2)2^n.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "SINGLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "9257b588-fd6b-478f-96cf-263f16fb231f",
+        "option_text": "(n+2)2^n",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "e40623f0-b510-412d-b5d3-775f84ffbb4c",
+        "option_text": "(n+1)2^n",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "e16b0e9c-10b1-462e-96f8-61d084e5023e",
+        "option_text": "(n−1)2^n",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "8ee22836-2053-4ec0-a768-17d2a52aa93e",
+        "option_text": "(n+1)2^(n−1)",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:23:43.549307Z",
+    "updated_at": "2026-12-12T16:23:43.549324Z"
+  },
+  "intended": {
+    "question_text": "Evaluate $\\sum\\sum \\left[\\binom{n}{i} + \\binom{n}{j}\\right]$ over integer pairs $0 \\le i \\le j \\le n$.",
+    "solution_text": "1. Split the double sum into the diagonal ($i = j$) and off-diagonal ($0 \\le i < j \\le n$) pairs.\n2. Using symmetry between $i$ and $j$, each $\\binom{n}{r}$ appears $(n+2)$ times in total across the sum.\n3. Factor out $(n+2)$ and apply $\\sum_{r=0}^{n} \\binom{n}{r} = 2^n$:\n$$\\sum_{0 \\le i \\le j \\le n} \\left[\\binom{n}{i} + \\binom{n}{j}\\right] = (n+2) \\sum_{r=0}^{n} \\binom{n}{r} = (n+2)2^n$$\n4. Correct answer: Option A ($(n+2)2^n$).",
+    "options": {
+      "A": "$(n+2)2^n$",
+      "B": "$(n+1)2^n$",
+      "C": "$(n-1)2^n$",
+      "D": "$(n+1)2^{n-1}$"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "questionId": "1601d20c-e9ba-4746-a14c-77ef987bd5b6",
+  "question_number": "Integer-9",
+  "capturedAt": "2026-12-12T16:59:02.679Z",
+  "before": {
+    "id": "1601d20c-e9ba-4746-a14c-77ef987bd5b6",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "If {x} denotes the fractional part of x, evaluate 82·{3^1001/82}.",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "The expression is the remainder of 3^1001 on division by 82. Since 3^4=81≡−1 (mod 82), 3^1001=3(3^4)^250≡3, so the answer is 3.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "NUMERICAL",
+    "numerical_lower_bound": "3.0000",
+    "numerical_upper_bound": "3.0000",
+    "options": [
+      {
+        "id": "710b1c4f-5715-453c-a343-728ff896f3b4",
+        "option_text": "3",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:24:51.133116Z",
+    "updated_at": "2026-12-12T16:24:51.133132Z"
+  },
+  "intended": {
+    "question_text": "If $\\{x\\}$ denotes the fractional part of $x$, evaluate $82 \\cdot \\left\\{\\frac{3^{1001}}{82}\\right\\}$.",
+    "solution_text": "1. Express $3^{1001}$ modulo $82$: note that $3^4 = 81 = 82 - 1 \\equiv -1 \\pmod{82}$.\n2. Rewrite $3^{1001} = 3 \\cdot (3^4)^{250}$:\n$$3^{1001} \\equiv 3 \\cdot (-1)^{250} = 3 \\pmod{82}$$\n3. Thus $\\frac{3^{1001}}{82} = q + \\frac{3}{82}$ for an integer $q$, so $\\left\\{\\frac{3^{1001}}{82}\\right\\} = \\frac{3}{82}$.\n4. Multiply by $82$: $82 \\cdot \\frac{3}{82} = 3$.",
+    "options": {}
+  }
+}

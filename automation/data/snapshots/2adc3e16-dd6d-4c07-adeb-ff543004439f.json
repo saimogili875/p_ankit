@@ -1,0 +1,45 @@
+{
+  "questionId": "2adc3e16-dd6d-4c07-adeb-ff543004439f",
+  "question_number": "Integer-8",
+  "capturedAt": "2026-12-12T16:58:54.892Z",
+  "before": {
+    "id": "2adc3e16-dd6d-4c07-adeb-ff543004439f",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "Find p if the coefficient of x^50 in (1+x)^1000+2x(1+x)^999+3x²(1+x)^998+...+1001x^1000 equals C(1002,p).",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "The coefficient is the binomial sum Σ(k+1)C(1000−k,50−k), k=0,...,50. The binomial summation identity reduces it to C(1002,50), so p=50.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "NUMERICAL",
+    "numerical_lower_bound": "50.0000",
+    "numerical_upper_bound": "50.0000",
+    "options": [
+      {
+        "id": "d32d9fe3-cf0d-4e25-8c71-842003b2f498",
+        "option_text": "50",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:24:37.498281Z",
+    "updated_at": "2026-12-12T16:24:37.498299Z"
+  },
+  "intended": {
+    "question_text": "Find $p$ if the coefficient of $x^{50}$ in $(1+x)^{1000} + 2x(1+x)^{999} + 3x^2(1+x)^{998} + \\dots + 1001x^{1000}$ equals $\\binom{1002}{p}$.",
+    "solution_text": "1. Factor out $(1+x)^{1000}$ to recognize an arithmetico-geometric series with ratio $r = \\frac{x}{1+x}$:\n$$S = (1+x)^{1000} \\sum_{k=0}^{1000} (k+1)\\left(\\frac{x}{1+x}\\right)^k$$\n2. Using $(1 - r)^{-2} = \\sum_{k=0}^{\\infty} (k+1)r^k$ (the tail for $k > 1000$ has degree $> 1000$ in $x$), the coefficient of $x^{50}$ equals that in $(1+x)^{1000}\\left(1 - \\frac{x}{1+x}\\right)^{-2} = (1+x)^{1002}$.\n3. The coefficient of $x^{50}$ in $(1+x)^{1002}$ is $\\binom{1002}{50}$.\n4. Comparing with $\\binom{1002}{p}$ gives $p = 50$.",
+    "options": {}
+  }
+}

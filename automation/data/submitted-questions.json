@@ -1,0 +1,1262 @@
+[
+  {
+    "fingerprint": "e88167a14c0438f2559dcf9b252b828fc2218fb3a732a6d3caf93bb64d377760",
+    "questionId": "470f5bf3-16a3-41c5-ad1f-2e2aea2d7d91",
+    "question_number": "A-1",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T15:36:28.363Z"
+  },
+  {
+    "fingerprint": "1baa574b064d0296736fab6d33811e097b5fea32418d4b585f670e7bb2837c0e",
+    "questionId": "02cf8620-9523-437b-80c6-b28e0cf5cdee",
+    "question_number": "A-2",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T15:54:26.857Z"
+  },
+  {
+    "fingerprint": "650b63a88d7a0699900bda0aa6b3df03743721591d2157e749bdafef3a60af07",
+    "questionId": "c893af5a-d28f-4e7b-b2c4-4e1d1488b589",
+    "question_number": "A-5",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:17:10.047Z"
+  },
+  {
+    "fingerprint": "607f0e60ea9c315f950d64177213ba5a53ab9cbf819f036c822b3761b44680e3",
+    "questionId": "9283c464-f644-461d-9634-34110de22492",
+    "question_number": "A-6",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:21:36.821Z"
+  },
+  {
+    "fingerprint": "2f6f036525d6ed3b424268abeee61093733ac6201681260b34abea7b8c6ab75a",
+    "questionId": "f7669ff0-4594-49a1-bb52-8b3cede39751",
+    "question_number": "AIEEE-2009-Q1",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:23:17.636Z"
+  },
+  {
+    "fingerprint": "aa55467a7b8751155ae4565a23efb0fd1863b485e46d69c8ef0a61d6d3b57fe6",
+    "questionId": "61744940-c9a1-4516-a0b9-d26f193ac473",
+    "question_number": "Comp-1-Q2",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:23:31.007Z"
+  },
+  {
+    "fingerprint": "eae939a2accef6bcbd3be2e476f44deb7358d1458faf29ffd3c2f1808e8c7626",
+    "questionId": "2ecbecde-51cc-4b25-aeb7-7b7b9638fe6e",
+    "question_number": "Comp-1-Q3",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:23:44.252Z"
+  },
+  {
+    "fingerprint": "be1e4d2c27a100e41edf8b5e74ae3e2131b5e7d4f4f32c3e8c7838de41641f63",
+    "questionId": "a46b7696-bb06-4b2f-a0b7-4e453f4ad615",
+    "question_number": "Comp-2-Q4",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:23:58.359Z"
+  },
+  {
+    "fingerprint": "00a0d337629f771af66719c7a7464e139c71808c4c86f1059a5e608705883522",
+    "questionId": "0969d33d-e85c-4acc-9126-0f25998f986d",
+    "question_number": "Comp-2-Q5",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:24:11.106Z"
+  },
+  {
+    "fingerprint": "8ce78a8dc14900b61a9a9575805456babc7db96d690a48fb43c3cc15d8591cd5",
+    "questionId": "d878c44c-2d1d-466d-aeee-644f18b3847f",
+    "question_number": "Comp-2-Q6",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:24:24.886Z"
+  },
+  {
+    "fingerprint": "2cf6a3b003f3617e30a4c2ef1998754c8cb5e74643f98fee32ff0e23a4ec6b51",
+    "questionId": "2adc3e16-dd6d-4c07-adeb-ff543004439f",
+    "question_number": "Integer-8",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:24:37.996Z"
+  },
+  {
+    "fingerprint": "2594eed092d7e326cfcd4cdac0505fc31c9e9743aec267e0044dfd37e89c546e",
+    "questionId": "1601d20c-e9ba-4746-a14c-77ef987bd5b6",
+    "question_number": "Integer-9",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:24:51.625Z"
+  },
+  {
+    "fingerprint": "991326a86d0e3500f6980da6c65234432761b49cee55daae0beb86e618a1a97b",
+    "questionId": "3d7e3fb4-ff46-45c6-9d79-5a0a3808a365",
+    "question_number": "Integer-10",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:25:04.028Z"
+  },
+  {
+    "fingerprint": "e1986f0af8bf9e67039ab48eb4b673fee6b9df10e970525e128dc3db78f2b78f",
+    "questionId": "e8117f8e-04a7-45c8-a8a8-f919708f3089",
+    "question_number": "Integer-11",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:25:18.303Z"
+  },
+  {
+    "fingerprint": "968bd2dc060a2db0d4593b635bd4b35d1fda368f5efeaf4d0e647e47f82d4bc4",
+    "questionId": "ce0bca8a-d3c8-4c42-a323-1d72263b5c9a",
+    "question_number": "Integer-12",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:25:30.308Z"
+  },
+  {
+    "fingerprint": "cf9c779f760bec440393312c123c26568f264ad21467dc6c5e9ada41ad9624f9",
+    "questionId": "a3ea3545-0aae-4c87-b966-d715124e1f12",
+    "question_number": "Part-III-1",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:25:44.890Z"
+  },
+  {
+    "fingerprint": "74636961a9c871445f32c82ef9d6aa42ad2e1747802c53e18eb9fecdce86adc6",
+    "questionId": "2d4e8f02-8ff3-4268-8af3-88d77567e04f",
+    "question_number": "Part-III-2",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:25:58.460Z"
+  },
+  {
+    "fingerprint": "6bef62081c4c66c978867fff74b9bd265b2ed88756060aca192ed86f650b0134",
+    "questionId": "3ee180f2-5a4f-4e36-9870-360a1a2b8c78",
+    "question_number": "Part-III-3",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:26:10.926Z"
+  },
+  {
+    "fingerprint": "e75e5b7aefb4b1c99c4df06bb2793a0f47d433af7f0e923dfb85af2863baf444",
+    "questionId": "03b1aea1-ad16-45ac-ace4-00ae5deda3f4",
+    "question_number": "Part-III-4",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:26:24.918Z"
+  },
+  {
+    "fingerprint": "cc18625c43d3ecfa804b8f61b1350b561629f7fc8e96c4e8867d09bca09334f7",
+    "questionId": "160c494f-77ee-4e03-a01d-f3a23c93ba17",
+    "question_number": "Part-III-5",
+    "chapter": "Binomial Theorem",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T16:26:37.858Z"
+  },
+  {
+    "fingerprint": "419441cae2f06c9832ce9fcabce23907b1c0c6a1fe45c766153fea618c8820d3",
+    "questionId": "55889565-8ccd-4572-951e-82de3d1fc631",
+    "question_number": "A-1",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:12:05.405Z"
+  },
+  {
+    "fingerprint": "c435c1a670915a6ab831b0583bf19cacb05930ec1b89f3d2d25988d47cb5e5e1",
+    "questionId": "4e5e243f-d937-4f59-ad3a-cb71a3f22cd1",
+    "question_number": "A-2",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:12:19.556Z"
+  },
+  {
+    "fingerprint": "09475ea2ee08bdc66113bc49434a94ad15ad58b88e575056f65a926f5aa8f01f",
+    "questionId": "1d4dc937-2d58-4c82-86f0-626a69af6b60",
+    "question_number": "A-3",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:12:34.369Z"
+  },
+  {
+    "fingerprint": "a7094d77df7a280319784178218763502888dc2f35a831b8b2294633cd29d30f",
+    "questionId": "3cc09a90-aff8-4ec3-8ac3-b6c50d9bae7c",
+    "question_number": "A-4",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:12:49.017Z"
+  },
+  {
+    "fingerprint": "44d82007a7a9cd3187441b9ba809baa6b7a357d121ade5a21fbfc44c79ef2ef1",
+    "questionId": "17805c8f-d91e-4e49-8e8c-235a0b857314",
+    "question_number": "A-5",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:13:03.629Z"
+  },
+  {
+    "fingerprint": "6aa4482e76279012f2074264b84db1b986e4ad5ea6470957aa4408226b8717ae",
+    "questionId": "2cef2edc-31c1-4a98-9e2d-d6052bb38b38",
+    "question_number": "A-6",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:13:18.698Z"
+  },
+  {
+    "fingerprint": "4edbc972099c7cc01137ccd5f2a2a28f68fae6a1cd1387ca0879000eedae4089",
+    "questionId": "5d79a4ef-b9db-4f2c-944e-67af5c1219ce",
+    "question_number": "A-7",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:13:34.206Z"
+  },
+  {
+    "fingerprint": "5fda465994d88ade9f28f14eae03a4bcf11cb39507284c66b5682ecc98cc82b1",
+    "questionId": "082f14df-78fe-4a50-bfd4-dc587925c229",
+    "question_number": "A-8",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:13:51.246Z"
+  },
+  {
+    "fingerprint": "f9efd6dfaea9f80357a341cd60b5b5695b9cedd920ae9e5ef9963b20cfc17ae4",
+    "questionId": "bedfc85a-386c-462e-accd-543d27611157",
+    "question_number": "A-9",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:14:06.183Z"
+  },
+  {
+    "fingerprint": "d90328fc399693305a008788f55b3389a37b3a3ef77ef4f7b38ed6f5fb437e44",
+    "questionId": "a9ba44d7-8c5e-47ed-9e2a-67672a47bb08",
+    "question_number": "A-10",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:14:21.492Z"
+  },
+  {
+    "fingerprint": "62cdabeaa9f11df29b9c638c25fc71969fbdcb07676587144bc84770d3c9f1b8",
+    "questionId": "d2777688-cb48-44d6-b94a-141957871f5d",
+    "question_number": "Integer-1",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:14:35.524Z"
+  },
+  {
+    "fingerprint": "06935ae89fefeefdbdaf7ca00ff772fe87bd3d332d01c273d8c940f14e3b10b7",
+    "questionId": "a20767ba-72ed-4391-b31d-c318e9e720c0",
+    "question_number": "Integer-3",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:14:49.679Z"
+  },
+  {
+    "fingerprint": "758e99f1b2fbfb1b8f457d52fd1057acbbee123a6b221361214800d2e3ce0408",
+    "questionId": "179d6c99-db03-42de-9d78-b827faa41c7c",
+    "question_number": "Integer-4",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:15:04.190Z"
+  },
+  {
+    "fingerprint": "2be517b7e0a53e0a16e297836bb7850105a8ec6b66a21c1cbf7fc359e306eed6",
+    "questionId": "c138ca98-2abf-499b-b6a1-77b9569a7187",
+    "question_number": "Integer-5",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:15:19.630Z"
+  },
+  {
+    "fingerprint": "9ae67a5fde2f87fc205a6afaf509462f255f1e6dd5167698055c2a4f890baedf",
+    "questionId": "6e1586fc-17a9-4c15-a05a-52f64a06a7a7",
+    "question_number": "Integer-6",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:15:35.146Z"
+  },
+  {
+    "fingerprint": "6287e278ed0abdf1236aed4caed30285e359bc3c0486246acd073799c2077ec1",
+    "questionId": "6971a818-be4f-47e7-885d-5c5c8b58e0ca",
+    "question_number": "Part-III-1",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:15:54.531Z"
+  },
+  {
+    "fingerprint": "eff07209c95a9a7ea140c0785ece0eaa039634740f0a8a08c7bf90708ef788ea",
+    "questionId": "fb1985ee-a3a7-48aa-a91a-426783a28c06",
+    "question_number": "Part-III-2",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:16:14.250Z"
+  },
+  {
+    "fingerprint": "af96d34e0eb074098d05c1edbe8499ef470d3373896b4d1556a2eabc52a55260",
+    "questionId": "c0982dba-efe9-4945-acc5-1f622c663991",
+    "question_number": "Part-III-3",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:16:34.265Z"
+  },
+  {
+    "fingerprint": "abd583f7d40e978147d4fb522cbeba32d50af95bbe3f149cc65f326ac7287846",
+    "questionId": "88f002d5-0535-451a-a8db-a66e582243de",
+    "question_number": "Part-III-4",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:16:49.723Z"
+  },
+  {
+    "fingerprint": "eb43f2fbe75c4df51c48656053aa811effd0fc10526b8e84800da27518786a97",
+    "questionId": "6608b7e2-dffe-4e74-ab80-5e4b31cf498c",
+    "question_number": "Part-III-5",
+    "chapter": "Complex Number",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-12T18:17:05.789Z"
+  },
+  {
+    "fingerprint": "ddb4dc09c742fe084e93cc4578889874dc2019cb8585ebcf1b79398871256ddb",
+    "questionId": "1cd2a4e6-2be3-4f61-9224-577a79d14fe0",
+    "question_number": "DE-P1-Q1",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:17:23.563Z"
+  },
+  {
+    "fingerprint": "ad4e827032649820639eb7be3be93cea3e8c252de3b12f98a15fe3cbfe977cc1",
+    "questionId": "04bb3505-ed38-440a-a73a-1c9dccec900a",
+    "question_number": "DE-P1-Q2",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:21:41.755Z"
+  },
+  {
+    "fingerprint": "9a4e1510cad4204a315672050ece87b563619d1dfd5c14cf160722cdaad60ad7",
+    "questionId": "efc37541-92d8-4b5b-8312-43c5d74a9d73",
+    "question_number": "DE-P1-Q3",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:21:55.824Z"
+  },
+  {
+    "fingerprint": "a9fa206dc7924ae6055df2dfb2c410581ae52028bf4deb5f66b0ddeddd460c8d",
+    "questionId": "e6d880ea-4e0a-4126-880f-77dd23b70f48",
+    "question_number": "DE-P1-Q4",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:22:09.622Z"
+  },
+  {
+    "fingerprint": "eca67321e18a681dffffb98e015e54ea96af5abc4bda43859fc08ce205055f37",
+    "questionId": "fafe1bd6-de57-4dc8-890d-ad06b5556ce7",
+    "question_number": "DE-P1-Q5",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:22:23.968Z"
+  },
+  {
+    "fingerprint": "0cd73f42a5fb19c502277fa16de797af5f512b3add4bab26531e0155632fd564",
+    "questionId": "e061d42b-85c6-4543-a5d9-c3b32a0c10ca",
+    "question_number": "DE-P1-Q6",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:22:39.317Z"
+  },
+  {
+    "fingerprint": "ce7fa3972c3d30eb3826d982f25466d8f5d2b311a4b69a1c15f6dcdfbe4787bb",
+    "questionId": "adb217cc-2b31-45a6-bd69-a04e5b6f9c62",
+    "question_number": "DE-P1-Q7",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:22:54.083Z"
+  },
+  {
+    "fingerprint": "ffaaec7c9699133424ce52544fd9cceaea5192631e324efacdb13ac7b0b18825",
+    "questionId": "ce445d90-d6ec-4863-97e9-a2ce61c19549",
+    "question_number": "DE-P1-Q8",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:23:08.387Z"
+  },
+  {
+    "fingerprint": "875e70b5a310684c1e1a4212b31a15082736c030218756bac541f7361bb54a0a",
+    "questionId": "ee160f33-9031-48cc-8dc9-5c9879726c51",
+    "question_number": "DE-P1-Q9",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:23:23.311Z"
+  },
+  {
+    "fingerprint": "2fda20a0a4a9bf2b3b5860931b08f15c629188da339f1692ee079c40102ce211",
+    "questionId": "2533eb49-be80-4440-94dc-4414e9b560dd",
+    "question_number": "DE-P1-Q10",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:23:37.351Z"
+  },
+  {
+    "fingerprint": "a6d48abc8d69e862663d8d72cc20b9b03b479d4ea4f24ba5145b9edb14f43131",
+    "questionId": "182cb3e1-6b81-439f-90c9-3ec5bd01ec2f",
+    "question_number": "DE-PN-Q1",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:23:52.120Z"
+  },
+  {
+    "fingerprint": "c98895e7b59bd076ff3581f748024dac95a4c14cce0318f929c93cf3a267b303",
+    "questionId": "97b89e71-f26a-421a-a510-0688b9aaee52",
+    "question_number": "DE-PN-Q2",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:24:05.952Z"
+  },
+  {
+    "fingerprint": "27924100f2e52ea79ac67f642f544b2cee3410c987ecf78e310145e85ff1cf60",
+    "questionId": "9a9f52d6-b031-47ef-9c16-c93aceb8c6b0",
+    "question_number": "DE-PN-Q4",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:25:25.748Z"
+  },
+  {
+    "fingerprint": "2ce7369dcb20871cca8f5f46adb0175884d2c29cd1e95ac8f5c20e8cb21c49fd",
+    "questionId": "dcb1042f-d77a-460e-9e46-b9b4572b2f34",
+    "question_number": "DE-PN-Q5",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:25:39.656Z"
+  },
+  {
+    "fingerprint": "b58ad296113a4dc479a8f7ff4759ba7fd7b75fb78309bb5f4f6ffe77eb56e146",
+    "questionId": "63d5b12e-6069-4994-8c7b-a5d6d581df31",
+    "question_number": "DE-PN-Q7",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:25:53.762Z"
+  },
+  {
+    "fingerprint": "1aa849b6e115cdfe5049984454f0dbe574d7878ce8fffdd48a8bb6f1953b4bf1",
+    "questionId": "39fadb85-1c77-497d-a461-c297beb24a3c",
+    "question_number": "DE-P3-Q1",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:26:08.737Z"
+  },
+  {
+    "fingerprint": "3ff1561ca96a44fb4eeaaa730d4534c742f7e1d4e970e50e5498ea038eb21a00",
+    "questionId": "da741118-49e9-45ac-9daf-25b75d61af27",
+    "question_number": "DE-P3-Q2",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:26:22.629Z"
+  },
+  {
+    "fingerprint": "dcd5ffe4975cb9c1be77b5ca8fe45781d2ae9c72492a8419b8807fe68174c481",
+    "questionId": "5651748a-e9ae-480e-85e7-fa4a3438ed5b",
+    "question_number": "DE-P3-Q3",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:26:37.480Z"
+  },
+  {
+    "fingerprint": "686b2e8744a3c3292a8df2b9b6dc5ad216f4c131b37324844973368aaafc1881",
+    "questionId": "4ba9c18c-6f5a-4c8d-a5f7-f82a8bc39f6d",
+    "question_number": "DE-P3-Q4",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:26:51.852Z"
+  },
+  {
+    "fingerprint": "ba82c5ebe8aab34da8a031bbb9b51c0051aa6fe5dd4fef85f4ad1beca70b57dd",
+    "questionId": "c2381612-cb60-4ea1-95c4-8c0c06fdfc46",
+    "question_number": "DE-P3-Q5",
+    "chapter": "Differential Equation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:27:06.712Z"
+  },
+  {
+    "fingerprint": "f148de158666aa0e9b78d3a03b5ef99c769530baaa4843086f123da23b5c812f",
+    "questionId": "ddcc2205-c134-4012-bc13-f83c1b4bc9c3",
+    "question_number": "LIM-SC-01",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:35:43.619Z"
+  },
+  {
+    "fingerprint": "9e9d126317067127b26e01a1ba9d93b95afdc49dbc97c20561a0283326a8ceb9",
+    "questionId": "fd719ea2-b5cf-48a8-bb2a-b595e8c0b376",
+    "question_number": "LIM-SC-02",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:35:58.030Z"
+  },
+  {
+    "fingerprint": "fe8b0e64aa1ed16e9ea2503459d945f854bb7efde24a6871c4785607f9bcf979",
+    "questionId": "3220c4ca-ecf6-4146-a909-2db702de7212",
+    "question_number": "LIM-SC-03",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:36:12.102Z"
+  },
+  {
+    "fingerprint": "285fb1d0a222d6c939a251f0ede0e305b69a290aa934528170487f9c4d367bed",
+    "questionId": "825f365b-e562-4440-9b5d-3056a3715492",
+    "question_number": "LIM-SC-04",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:37:38.594Z"
+  },
+  {
+    "fingerprint": "8e380dde01cc2ea2e1392d4f1942f976e26d512c767d1ad43b450aded7617c92",
+    "questionId": "20cafb94-8f41-4d29-a4c0-73c75e4f6bec",
+    "question_number": "LIM-SC-05",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:37:53.103Z"
+  },
+  {
+    "fingerprint": "b9739e02f86eb52c71ca3a99dfeef599fb3c3cbb39c127095022abd08c78ce37",
+    "questionId": "1fae10cc-159a-4698-a343-32c04df8256d",
+    "question_number": "LIM-SC-06",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:38:07.254Z"
+  },
+  {
+    "fingerprint": "f18d5b84c52844c93ba4f3f5274bd4b2dcf44477ebd9485f4ffdef2e6c5705db",
+    "questionId": "974348af-b1ed-463b-86f0-2e2dabbda03d",
+    "question_number": "LIM-SC-07",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:38:21.705Z"
+  },
+  {
+    "fingerprint": "e2f4ac29bc49903bf89643d04f31e8220e29f6a4eb9e674cf3b06b0184aa13fc",
+    "questionId": "43ca6d37-b397-4ace-b2ec-d630dc240658",
+    "question_number": "LIM-SC-08",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:38:35.551Z"
+  },
+  {
+    "fingerprint": "39224efa7f45bf5bcb93ac70bb0a3d0d4e7f4a371cf2fa6f024db83100173689",
+    "questionId": "2541976c-b22e-4782-b626-08aa7a805621",
+    "question_number": "LIM-SC-09",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:38:51.053Z"
+  },
+  {
+    "fingerprint": "4c71f66ae71aaf9615039030dd712adb26f7597289378734a181a3b61a0f88b0",
+    "questionId": "2f23c0fc-81cb-4276-b34f-9e146dc8a91c",
+    "question_number": "LIM-SC-10",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:39:04.770Z"
+  },
+  {
+    "fingerprint": "732f060dd9688621ffbda7193f32ca9573ea83c193e51018987fedf963e9a809",
+    "questionId": "0d395441-157a-44d2-bff0-c2aec0672855",
+    "question_number": "LIM-NV-01",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:39:19.223Z"
+  },
+  {
+    "fingerprint": "7cc02c0be43dc4b5b06d6ab3b5fef756c036005558f59c497fd4ebd39ebb99a2",
+    "questionId": "93758ba5-4245-4374-8c42-22fbc3b232a8",
+    "question_number": "LIM-NV-02",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:39:33.001Z"
+  },
+  {
+    "fingerprint": "6eedbea6633e41df617b2bdcb2616b88a7938bbb834b35df098982756beccf91",
+    "questionId": "5a4a6c0d-788c-4529-ba20-c1f203ef4773",
+    "question_number": "LIM-NV-03",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:39:47.530Z"
+  },
+  {
+    "fingerprint": "61140bf1667e1779664bbaf187512ea31843070770fc08379fb63e460f121f71",
+    "questionId": "6aceeefa-b4c0-4bf6-991a-5c5ba62202d3",
+    "question_number": "LIM-NV-04",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:40:00.636Z"
+  },
+  {
+    "fingerprint": "f24b34875b57025222ff0f7f6bd9a22a4cdf6aa36741dab0d98cd3adcf0fd20e",
+    "questionId": "46c28159-03c3-41cf-a6fa-4e2c7733cd02",
+    "question_number": "LIM-NV-05",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:40:16.537Z"
+  },
+  {
+    "fingerprint": "92d12dd011d68409090e1347bdeb2ca9f318bf96c8f5d1d7f49a1846bd1593a9",
+    "questionId": "a4c04665-2852-45da-af3e-d92e16e603e5",
+    "question_number": "LIM-MC-01",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:40:31.402Z"
+  },
+  {
+    "fingerprint": "07a246b380769453bdeb8945fcb4a8597a9868662ea527739d39aa6b437cfd1f",
+    "questionId": "7d7694e6-e252-4b9d-84c5-2842828abb58",
+    "question_number": "LIM-MC-02",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:40:47.176Z"
+  },
+  {
+    "fingerprint": "bdcf34315655713839f6d0ec795750fa6f51bcd05277d897a9da82b54e268df9",
+    "questionId": "6acc0811-886a-4807-a6b2-12728c644ef1",
+    "question_number": "LIM-MC-03",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:41:02.672Z"
+  },
+  {
+    "fingerprint": "586be1d46a6ba7ac7f4f115a1b875108e75019aea2ed9a137c03a1348eebdd6f",
+    "questionId": "702bf332-29de-4eaa-88de-cd0eab38a68c",
+    "question_number": "LIM-MC-04",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:41:18.196Z"
+  },
+  {
+    "fingerprint": "504f755344a33f34abd31be72eb644c1ce6014777217f98226216032da75a1ea",
+    "questionId": "257534e3-8cc9-41db-92fa-35f1974004d6",
+    "question_number": "LIM-MC-05",
+    "chapter": "Limits Continuity Derivability",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T05:41:35.048Z"
+  },
+  {
+    "fingerprint": "910b3bc9593554ecadeed7a15e71db1b402a265c40aaddfba6bf78a66440cb25",
+    "questionId": "54bf0e61-d763-4d95-a83e-9c6a23aab42a",
+    "question_number": "AOD-01",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:05:08.877Z"
+  },
+  {
+    "fingerprint": "6da610961d1f413be9f794a2d19f2f0c6bc10afb61a918eea76f84737bb79ded",
+    "questionId": "ed84f25b-0f8d-4bf5-9e35-21e3c6c0b890",
+    "question_number": "AOD-02",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:05:24.239Z"
+  },
+  {
+    "fingerprint": "24e5bf9d2806983cda97033db176521016544bf8cb1ef93d8b2c3a0acb300d8b",
+    "questionId": "f7f61964-6607-4778-a587-bec5a356c8e5",
+    "question_number": "AOD-03",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:05:38.825Z"
+  },
+  {
+    "fingerprint": "f25f19330b0e0917511a0c52f8fa14839951604b13b427ead9a88b705e2d9141",
+    "questionId": "17768e70-7887-4d18-9b85-5b218e41b1db",
+    "question_number": "AOD-04",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:05:52.448Z"
+  },
+  {
+    "fingerprint": "4277312b19f682b0227b880562952b4db6640e34650d3269b1387e56feb20982",
+    "questionId": "faa80a0f-bee1-465e-8f89-97fc502a567f",
+    "question_number": "AOD-05",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:06:06.988Z"
+  },
+  {
+    "fingerprint": "da3f8277a9321d980917245f8357619365fa7f5101c1c79d6d62951dd5c020df",
+    "questionId": "57cdbe71-8f84-47d7-a97e-7cc29bc81eea",
+    "question_number": "AOD-06",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:06:21.270Z"
+  },
+  {
+    "fingerprint": "c1770e9eb570f777cc2b35265022050484066501573f1c3860ed83851de51c7a",
+    "questionId": "fd4c14ef-659c-4aaf-83fc-2204011831d9",
+    "question_number": "AOD-07",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:06:34.880Z"
+  },
+  {
+    "fingerprint": "f780250a747c200719ea08f3e35d073b9f9ec78b5390e41f15a02312617debed",
+    "questionId": "906edd97-0565-4368-af10-b5ed51f287e5",
+    "question_number": "AOD-08",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:06:49.743Z"
+  },
+  {
+    "fingerprint": "ba8aecb527d757f1a0540b9ffe0722a08f91feb7eea8edad8cff8e6d0ad7e4ba",
+    "questionId": "1864b834-6dbc-4751-823d-dacc5587925f",
+    "question_number": "AOD-09",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:07:03.496Z"
+  },
+  {
+    "fingerprint": "026954a3d0b16e095e3dd07685a1b84e5e5c3a85926f6cbab989e4c0ec363788",
+    "questionId": "e8087149-0fe3-4256-93e3-edf033f55c27",
+    "question_number": "AOD-10",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:07:18.505Z"
+  },
+  {
+    "fingerprint": "6d6c092aa6b598a903ab3a3971e7feee3a8b98be5d7b77904d7a00fa10b04b4f",
+    "questionId": "4921d5a4-a016-48ce-88f9-96f7181573e5",
+    "question_number": "AOD-11",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:07:32.405Z"
+  },
+  {
+    "fingerprint": "473c0f6cb28381313364ab795718d042fc9dd590a8762328f2e577a297a9db8c",
+    "questionId": "cb22bb56-cd00-4aab-be8f-4d755202b84b",
+    "question_number": "AOD-12",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:07:46.422Z"
+  },
+  {
+    "fingerprint": "d209d127d6b41c2ecbb5b13e4cda4d8b9796ce183feed50b8e709466170dbcfc",
+    "questionId": "69b7990a-b2f1-4c9e-b4e7-55c02ae5bca1",
+    "question_number": "AOD-13",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:08:00.827Z"
+  },
+  {
+    "fingerprint": "aeb4907717e69e4855ca18f819ea9dc4f08e2307b5afb27f9edbe7379ee8131e",
+    "questionId": "d4683784-68a2-49a3-8f15-4fbfcb25dfb1",
+    "question_number": "AOD-14",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:08:15.530Z"
+  },
+  {
+    "fingerprint": "cd6865ab0c8a3ab8de739f73aba3409ccbbadf339681849117d617de11f290cc",
+    "questionId": "50535e2c-39d4-4c43-81b3-3e979d4b3ae2",
+    "question_number": "AOD-15",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:08:29.619Z"
+  },
+  {
+    "fingerprint": "a2cc959ec6e36fc562efb94f97f84a742c23ce6be1d137bfe62b4b66e9d48bb4",
+    "questionId": "6de5f689-7675-46f6-8e7e-97d0b58395ef",
+    "question_number": "AOD-16",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:08:46.074Z"
+  },
+  {
+    "fingerprint": "bf81119f5dc65f5a71f6cd266e27822e603db1813c03e11a59101bef9cf29b0a",
+    "questionId": "50131d27-e25f-4223-91f7-b1976ef8367e",
+    "question_number": "AOD-17",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:08:59.460Z"
+  },
+  {
+    "fingerprint": "f2800ca70a208ed5abe1338b24da222dde69afbc72ab33e15f4136575c1f7649",
+    "questionId": "df25cc0a-cf67-4316-bbc7-55609f4f387e",
+    "question_number": "AOD-18",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:09:15.232Z"
+  },
+  {
+    "fingerprint": "2ae170840850b6118ec69014806d5cb8166c2b8e6c2f6ee1f545da851ed774e3",
+    "questionId": "e8ee8cbe-bb43-452f-a1e8-598fa83b7216",
+    "question_number": "AOD-19",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:09:29.308Z"
+  },
+  {
+    "fingerprint": "f0b847b043d6460f0486332a52d8fc2a41a9be60e03e301d47b648c978f8e84a",
+    "questionId": "d563a05d-bd64-4c7b-bb1b-b4599bf030e8",
+    "question_number": "AOD-20",
+    "chapter": "Application of Derivative",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:09:44.158Z"
+  },
+  {
+    "fingerprint": "93dd4cecca4342cfc7d47621bf91fd2a76e8eda5bacec3f5ddbdf44bd49ac992",
+    "questionId": "bb66e2ba-205c-43e6-8128-4eb23a776188",
+    "question_number": "MATDET_001",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:20:53.246Z"
+  },
+  {
+    "fingerprint": "b6589196f2fa9d2b7d0563ec24691ff5294c80351e7b88c6605436617d8050d0",
+    "questionId": "8a2fc687-2864-423f-a60d-1076bb6bdd5c",
+    "question_number": "MATDET_002",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:21:07.935Z"
+  },
+  {
+    "fingerprint": "673955c2e09a69bbb4ce600efe581ccd23b85495442a138ba200e947a71f2b32",
+    "questionId": "d531e916-f8d9-48aa-bd19-82bbbbf57b9e",
+    "question_number": "MATDET_003",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:21:21.420Z"
+  },
+  {
+    "fingerprint": "f65e7d4320b2ec338891f8df63b11784689d8426fb5451ae8f5dfa286944224a",
+    "questionId": "ab522d68-c169-4c56-880e-bf3dc5855430",
+    "question_number": "MATDET_004",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:21:34.100Z"
+  },
+  {
+    "fingerprint": "66be5a8a412ee7bfbbbbb527aa5958c3010f8073a9d18d188f704bdb706c9fc0",
+    "questionId": "0fe5f987-8dad-4779-894d-fb7e3caac89f",
+    "question_number": "MATDET_005",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:22:39.073Z"
+  },
+  {
+    "fingerprint": "fb0805bb2824d891415482f84297062bf0c99bd6249580d2871227ed680c291c",
+    "questionId": "d202b446-8e0e-4da5-b10f-02bff1a93892",
+    "question_number": "MATDET_006",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:25:25.552Z"
+  },
+  {
+    "fingerprint": "c1e857ad9f085419e82b0160571762cbf83df7e881a0fed40ae7f2403da559cd",
+    "questionId": "ea559e03-3ebf-4a69-be78-3b501588474f",
+    "question_number": "MATDET_007",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:26:04.822Z"
+  },
+  {
+    "fingerprint": "f9de50c6138fd32a77349bc8fd4b84570b5287cdc121ac70ea81b5b2dff98e0a",
+    "questionId": "558b4c78-45e4-4e1f-840e-b779c89a2027",
+    "question_number": "MATDET_008",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:26:19.838Z"
+  },
+  {
+    "fingerprint": "6eb6c9769ad9a95bd84ffb5440cc775bc6e081f5c4e4b4d7eb0e94c7d9e2554f",
+    "questionId": "de8df5e5-5fc2-4d1a-859b-3195edad1782",
+    "question_number": "MATDET_009",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:26:33.102Z"
+  },
+  {
+    "fingerprint": "a1ef4c0af4c025dc89e7178ed03c8eca5ea519d9f48e3b4c7662605f28b8949b",
+    "questionId": "2b455663-c9aa-4647-93cb-f97a9b3303d1",
+    "question_number": "MATDET_010",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:26:48.939Z"
+  },
+  {
+    "fingerprint": "5bd0edf19ed4ed97cd5bf34b263998ccbb334d58bdb605b09133ad2ab47dbb56",
+    "questionId": "7613f4e1-319e-4764-9747-8a037103399a",
+    "question_number": "MATDET_011",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:27:02.244Z"
+  },
+  {
+    "fingerprint": "b1a0b9dcb3c72d30a6fda1485a405ebbec5a51c072129a4e1735729ca9c9e202",
+    "questionId": "9c6aa7f7-81e3-4b4d-9998-b6771f8d450c",
+    "question_number": "MATDET_012",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:27:19.193Z"
+  },
+  {
+    "fingerprint": "3edcfd9ceca61b379b57303778930863df012f172cbe95fa67e8e60187add8e5",
+    "questionId": "b86c097b-8c75-48a8-8f7a-9ac4c2083a38",
+    "question_number": "MATDET_013",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:27:32.650Z"
+  },
+  {
+    "fingerprint": "cd4e995e0b5e375b7bd6b10d52962ff220bee73776238ea093141d7a79129c79",
+    "questionId": "c65533e5-373c-402a-9a26-9ba76718f7c7",
+    "question_number": "MATDET_014",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:27:46.141Z"
+  },
+  {
+    "fingerprint": "7b5bb066eb5f6ef90962bedfad83a29057ae5236109a8c4463702a69533347c3",
+    "questionId": "68e225e3-1e99-4247-a251-322ac8a4a151",
+    "question_number": "MATDET_015",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:28:00.677Z"
+  },
+  {
+    "fingerprint": "4e963dd7af42026325e0a5dfa468cb4e43e91bfbb4eca2674272576afeb31778",
+    "questionId": "a020e511-b1ab-40d9-b976-24f18b4d49b1",
+    "question_number": "MATDET_016",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:28:14.262Z"
+  },
+  {
+    "fingerprint": "cf0f757f77c5fa8c1497d53482cb8f97c1c9dad56067f677a6e7cd221ed50d73",
+    "questionId": "13908daf-1efa-4244-b8f0-865f1e1edaee",
+    "question_number": "MATDET_017",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:28:30.330Z"
+  },
+  {
+    "fingerprint": "90c732b93274e459c8619ae9a7db230c8588d40dd7dec54a7e0dd97c666994e5",
+    "questionId": "8dede4f0-f5d5-4fc6-ab11-e3b63294734c",
+    "question_number": "MATDET_018",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:28:45.876Z"
+  },
+  {
+    "fingerprint": "e4fa476686cfc5e1d6bd8e60387b3dc0572edbe3d4b081fc2ad8e5ce12bff6aa",
+    "questionId": "e4adf26e-ffe3-472a-aac8-badc93cbd83b",
+    "question_number": "MATDET_019",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:29:01.214Z"
+  },
+  {
+    "fingerprint": "703977faace55145a89352f69ea3e70c98b71873e7dee9c42ad1ba9c509d5fbc",
+    "questionId": "30ebe356-5cd2-43f4-b925-5efe689e12d0",
+    "question_number": "MATDET_020",
+    "chapter": "Matrices and Determinants",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:29:16.012Z"
+  },
+  {
+    "fingerprint": "e618dc68682d249c86d04c782620e2a03c3061b93e31ed27f5624a2388431a4b",
+    "questionId": "1a516b82-3585-43a2-ab49-3226d3dc3c66",
+    "question_number": "MOD_001",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:38:12.476Z"
+  },
+  {
+    "fingerprint": "d0bfe2314b6e10c247602ac41bfb7e7ea8f54a83cce3b42f7c7de8023a460a7a",
+    "questionId": "1f977acc-07f2-4271-8454-f55dbcc7a571",
+    "question_number": "MOD_002",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:38:28.573Z"
+  },
+  {
+    "fingerprint": "b950c08ef79dd37c62c889e3c76dc87687ad02e3dd133f707a3a534b1e58fbe8",
+    "questionId": "b0de2a75-b2d0-4d8e-9167-d6c8779b62fd",
+    "question_number": "MOD_003",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:38:41.879Z"
+  },
+  {
+    "fingerprint": "5b5dd718e646ebeb21998aa604e12309fb038532e159a415605ff626b04d6983",
+    "questionId": "bece8eda-65c2-40b4-8224-a2106a366742",
+    "question_number": "MOD_004",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:38:57.424Z"
+  },
+  {
+    "fingerprint": "d3fac385b6e8b023ded78ea550be9d82c090d020522df44ea6f6b62d50963e77",
+    "questionId": "5cc9ee34-ecda-40bd-bb17-11286df6a824",
+    "question_number": "MOD_005",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:39:11.591Z"
+  },
+  {
+    "fingerprint": "230f20736647bd2fa72346b1135796daaea278de330ec74229377db4fa3b7a02",
+    "questionId": "bcb639f2-0e62-48e3-acbb-76d2fa7c31b9",
+    "question_number": "MOD_006",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:39:26.197Z"
+  },
+  {
+    "fingerprint": "580c764551d3022e24b24c8aa56e0b343587ba954babf6677cf90b3e7a8544ce",
+    "questionId": "48962dba-7530-4e6d-99cd-831be3fc3e98",
+    "question_number": "MOD_007",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:39:39.495Z"
+  },
+  {
+    "fingerprint": "94d13d88d24c0166640861bd81597e15367e069dc1a09f9a8351a0217e68db9f",
+    "questionId": "738a2297-3c8f-450a-b52b-349f22d01265",
+    "question_number": "MOD_008",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:39:54.947Z"
+  },
+  {
+    "fingerprint": "264fa12d24e190b1e7b00a4441cfb6a816509bd090a030c5fac28acafc484a0e",
+    "questionId": "053e284d-54bb-445e-9597-c13d119d0327",
+    "question_number": "MOD_009",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:40:09.814Z"
+  },
+  {
+    "fingerprint": "a0fff5231d42636897b2409f019feb10b9c9a535a9c92b9bda483da622cf3745",
+    "questionId": "0abc9b55-b157-44e7-9ef0-4279bf9d3a38",
+    "question_number": "MOD_011",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:40:23.932Z"
+  },
+  {
+    "fingerprint": "d514b5880059042f33af574234c8287ed03067e917502fec20ff240bdd870f37",
+    "questionId": "f9481be6-c7f6-47c2-a581-9b96f2f0f9b8",
+    "question_number": "MOD_012",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:40:38.442Z"
+  },
+  {
+    "fingerprint": "fa42fdeed260977f5a7df6872e8ca755a1730b025fe6c2680266857f11089acf",
+    "questionId": "fc7aecee-0f2c-4032-9e95-161c3f459b54",
+    "question_number": "MOD_013",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:40:53.224Z"
+  },
+  {
+    "fingerprint": "9732fcaf7abf0e31dc96489f6f99f00b40184b5775f68a34afb0afbd4b992cfa",
+    "questionId": "66f831b1-a912-45d0-8655-161db4c2407f",
+    "question_number": "MOD_014",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:41:09.224Z"
+  },
+  {
+    "fingerprint": "2a665bb10e839c12bfb16c7b72e6272cf95f3bae0f913c8a089b0b128efac557",
+    "questionId": "b3d9e76e-1f38-44fa-833e-cbdffa4a605d",
+    "question_number": "MOD_015",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:41:23.360Z"
+  },
+  {
+    "fingerprint": "c87bd35c77e384561dcaf765f6fdaa2c3ffff0a297af35dd87766aeaed839bc2",
+    "questionId": "b63d5de7-3111-49d7-b788-33a321f15869",
+    "question_number": "MOD_016",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:41:38.966Z"
+  },
+  {
+    "fingerprint": "ec1139669ee40a1d490ca78a8abcf11bc189f8863baf55ba96433b60d4d7f3af",
+    "questionId": "28b58b41-e0d5-4a85-b9f7-3efef5cf4797",
+    "question_number": "MOD_017",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:41:53.522Z"
+  },
+  {
+    "fingerprint": "a405e35200f565f586d0aba3d40497d01cd0bd77b5fcbf827d463dfafb2e684b",
+    "questionId": "0acc52a1-8a60-48ba-9900-d3c9db704516",
+    "question_number": "MOD_018",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:42:08.424Z"
+  },
+  {
+    "fingerprint": "cffb137c9c433a211b65fd535fa35e4320b6fe309555e619bcf5e770d5f0919f",
+    "questionId": "de704e7b-ac88-4868-b725-2461ff22f679",
+    "question_number": "MOD_019",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:42:24.854Z"
+  },
+  {
+    "fingerprint": "3bdaf953c4018588a5379b6a2a261c87093cde78019d814ff393daa9c9c5b2a6",
+    "questionId": "c6fc1633-db18-4854-ac0e-09f96a618c0b",
+    "question_number": "MOD_020",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:42:41.201Z"
+  },
+  {
+    "fingerprint": "f0754336ea0609477909c3d65eb4b443815c6c5dd13c70b0d23aa8096c84554a",
+    "questionId": "1dd24a1c-4056-48f8-833f-df16ff138eab",
+    "question_number": "MOD_010",
+    "chapter": "Method of Differentiation",
+    "course": "JEE Mains and Advanced",
+    "batch": "Dropper",
+    "submittedAt": "2026-12-13T06:50:06.551Z"
+  }
+]

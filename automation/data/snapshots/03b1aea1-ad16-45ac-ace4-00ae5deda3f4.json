@@ -1,0 +1,71 @@
+{
+  "questionId": "03b1aea1-ad16-45ac-ace4-00ae5deda3f4",
+  "question_number": "Part-III-4",
+  "capturedAt": "2026-12-12T17:01:25.240Z",
+  "before": {
+    "id": "03b1aea1-ad16-45ac-ace4-00ae5deda3f4",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "The sum Σ(r=1 to n)(−1)^(r−1)C(n,r)(a−r) is equal to:",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "Split the sum into aΣ(−1)^(r−1)C(n,r)−Σ(−1)^(r−1)rC(n,r). For n>1 these sums are 1 and 0 respectively, so the expression equals a. Therefore A and C are correct.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "MULTIPLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "eb1b7530-6410-4d57-9611-42436d08fe2e",
+        "option_text": "5 if a=5",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "f970b09b-7e8c-40ce-a1b9-09e39fbaafb6",
+        "option_text": "−5 if a=5",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "ad0225be-9eb6-4065-a75d-94d956fb53e8",
+        "option_text": "−5 if a=−5",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "17245c1b-e7be-40a5-b3b2-bfb8812ba95e",
+        "option_text": "5 if a=−5",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:26:23.271273Z",
+    "updated_at": "2026-12-12T16:26:23.271291Z"
+  },
+  "intended": {
+    "question_text": "The sum $\\sum_{r=1}^{n} (-1)^{r-1} \\binom{n}{r} (a - r)$ is equal to:",
+    "solution_text": "1. Split the sum into two parts:\n$$a\\sum_{r=1}^{n} (-1)^{r-1} \\binom{n}{r} - \\sum_{r=1}^{n} (-1)^{r-1} r\\binom{n}{r}$$\n2. From $(1-1)^n = 0$, we have $\\sum_{r=1}^{n} (-1)^{r-1} \\binom{n}{r} = \\binom{n}{0} = 1$.\n3. Using $r\\binom{n}{r} = n\\binom{n-1}{r-1}$, the second sum is $n\\sum_{r=1}^{n} (-1)^{r-1}\\binom{n-1}{r-1} = n(1-1)^{n-1} = 0$ (for $n > 1$).\n4. Thus the expression equals $a$, so $5$ when $a = 5$ and $-5$ when $a = -5$. Correct options: A and C.",
+    "options": {
+      "A": "$5$ if $a = 5$",
+      "B": "$-5$ if $a = 5$",
+      "C": "$-5$ if $a = -5$",
+      "D": "$5$ if $a = -5$"
+    }
+  }
+}

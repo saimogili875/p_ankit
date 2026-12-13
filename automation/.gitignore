@@ -1,4 +1,7 @@
+.env
+.env.*
 node_modules/
 dist/
 .playwright-profile/
 data/last-dry-run.png
+data/last-error.png

@@ -1,0 +1,71 @@
+{
+  "questionId": "02cf8620-9523-437b-80c6-b28e0cf5cdee",
+  "question_number": "A-2",
+  "capturedAt": "2026-12-12T16:48:02.283Z",
+  "before": {
+    "id": "02cf8620-9523-437b-80c6-b28e0cf5cdee",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "The total number of distinct terms in $(x+a)^{100} + (x-a)^{100}$ after simplification is:",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "Odd powers of $a$ cancel when the expansions are added. The surviving powers are $0, 2, 4, \\dots, 100$, giving $\\frac{100}{2} + 1 = 51$ terms.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "EASY",
+    "question_type": "SINGLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "f8049efd-3d3c-4fb1-a125-e6af332e402f",
+        "option_text": "$50$",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "d0af77ee-5908-44a5-9785-ff0a05cc5dcb",
+        "option_text": "$202$",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "f0d7238c-4996-4601-9513-e8205693456b",
+        "option_text": "$51$",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "9dea4de6-46e1-48cb-9a54-ec28221081ba",
+        "option_text": "None of these",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T15:47:40.872287Z",
+    "updated_at": "2026-12-12T15:47:40.872302Z"
+  },
+  "intended": {
+    "question_text": "The total number of distinct terms in $(x+a)^{100} + (x-a)^{100}$ after simplification is:",
+    "solution_text": "1. Write the binomial expansions:\n$$(x+a)^{100} = \\sum_{r=0}^{100} \\binom{100}{r} x^{100-r} a^{r}, \\quad (x-a)^{100} = \\sum_{r=0}^{100} (-1)^{r} \\binom{100}{r} x^{100-r} a^{r}$$\n2. Add both expansions: all odd $r$ terms have opposite signs and cancel out, leaving only even $r$ terms ($r = 0, 2, 4, \\dots, 100$).\n3. Count the remaining terms: $\\frac{100}{2} + 1 = 51$.\n4. Correct answer: Option C ($51$).",
+    "options": {
+      "A": "$50$",
+      "B": "$202$",
+      "C": "$51$",
+      "D": "None of these"
+    }
+  }
+}

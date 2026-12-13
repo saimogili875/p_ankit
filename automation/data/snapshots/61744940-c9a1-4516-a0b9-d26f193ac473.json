@@ -1,0 +1,71 @@
+{
+  "questionId": "61744940-c9a1-4516-a0b9-d26f193ac473",
+  "question_number": "Comp-1-Q2",
+  "capturedAt": "2026-12-12T16:57:19.863Z",
+  "before": {
+    "id": "61744940-c9a1-4516-a0b9-d26f193ac473",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "Let 0C0=1. Evaluate Σ(m=0 to n) Σ(p=0 to m) C(n,m)·C(m,p).",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "For each m, Σ(p=0 to m)C(m,p)=2^m. The expression becomes Σ(m=0 to n)C(n,m)2^m=(1+2)^n=3^n.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "SINGLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "92be30a9-8bda-40ea-bafa-4da9aa652a28",
+        "option_text": "2^(n−1)",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "38aeb261-da75-4799-bf65-5afc601137b0",
+        "option_text": "3^n",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "0a172793-d0b3-4fc1-8c9a-d5bdb5aa67a7",
+        "option_text": "3^(n−1)",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "2d05dd52-9cb1-428a-98d6-339944b81d39",
+        "option_text": "2^n",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:23:30.234203Z",
+    "updated_at": "2026-12-12T16:23:30.234217Z"
+  },
+  "intended": {
+    "question_text": "Let $\\binom{0}{0} = 1$. Evaluate $\\sum_{m=0}^{n} \\sum_{p=0}^{m} \\binom{n}{m}\\binom{m}{p}$.",
+    "solution_text": "1. Evaluate the inner sum first using $\\sum_{p=0}^{m} \\binom{m}{p} = 2^m$.\n2. Substitute into the outer sum:\n$$\\sum_{m=0}^{n} \\binom{n}{m} 2^m$$\n3. Apply the binomial expansion $(1+x)^n = \\sum_{m=0}^{n} \\binom{n}{m} x^m$ with $x = 2$:\n$$\\sum_{m=0}^{n} \\binom{n}{m} 2^m = (1 + 2)^n = 3^n$$\n4. Correct answer: Option B ($3^n$).",
+    "options": {
+      "A": "$2^{n-1}$",
+      "B": "$3^n$",
+      "C": "$3^{n-1}$",
+      "D": "$2^n$"
+    }
+  }
+}

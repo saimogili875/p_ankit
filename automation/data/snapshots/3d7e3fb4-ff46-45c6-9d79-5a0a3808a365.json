@@ -1,0 +1,45 @@
+{
+  "questionId": "3d7e3fb4-ff46-45c6-9d79-5a0a3808a365",
+  "question_number": "Integer-10",
+  "capturedAt": "2026-12-12T16:59:10.409Z",
+  "before": {
+    "id": "3d7e3fb4-ff46-45c6-9d79-5a0a3808a365",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "For the binomial (x/5+2/5)^n, if the only 9th term has the numerically greatest coefficient, find n.",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "The source answer key gives n=12. Compare successive term magnitudes to locate the unique maximum at the ninth term; retain the source's original expression when entering.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "MEDIUM",
+    "question_type": "NUMERICAL",
+    "numerical_lower_bound": "12.0000",
+    "numerical_upper_bound": "12.0000",
+    "options": [
+      {
+        "id": "56205c2c-b761-4da0-8cc9-1c9be780c942",
+        "option_text": "12",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:25:03.555245Z",
+    "updated_at": "2026-12-12T16:25:03.555261Z"
+  },
+  "intended": {
+    "question_text": "For the binomial $\\left(\\frac{x}{5} + \\frac{2}{5}\\right)^{n}$, if the only 9th term has the numerically greatest coefficient, find $n$.",
+    "solution_text": "1. The coefficient of $T_{r+1}$ in $\\left(\\frac{x}{5} + \\frac{2}{5}\\right)^n$ is $C_r = \\binom{n}{r} \\left(\\frac{1}{5}\\right)^{n-r} \\left(\\frac{2}{5}\\right)^r$.\n2. The ratio of successive coefficients is $\\frac{C_r}{C_{r-1}} = \\frac{2(n - r + 1)}{r}$.\n3. Since only the 9th term ($r = 8$) has the strictly greatest coefficient, we require $C_8 > C_7$ and $C_8 > C_9$, which gives $\\frac{2(n-7)}{8} > 1$ and $\\frac{2(n-8)}{9} < 1$.\n4. Solving $11 < n < 12.5$ for integer $n$ gives $n = 12$.",
+    "options": {}
+  }
+}

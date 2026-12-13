@@ -1,0 +1,71 @@
+{
+  "questionId": "c893af5a-d28f-4e7b-b2c4-4e1d1488b589",
+  "question_number": "A-5",
+  "capturedAt": "2026-12-12T16:53:25.592Z",
+  "before": {
+    "id": "c893af5a-d28f-4e7b-b2c4-4e1d1488b589",
+    "topic": null,
+    "subject": "4fc94ed1-4578-431a-b942-416c650eea61",
+    "subject_id": 1.0605426194370876e+38,
+    "subject_name": "Mathematics",
+    "subject_label": "Dropper · Mathematics",
+    "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+    "class_name": "Dropper",
+    "chapter": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+    "chapter_name": "Binomial Theorem",
+    "question_text": "If the second term of [a^(1/13) + a^(-1)]^n is 14a^(5/2), find C(n,3)/C(n,2).",
+    "question_image": null,
+    "question_image_url": "",
+    "solution_text": "Use the binomial general term to equate the exponent and coefficient in the second term. The source answer key marks option A; verify the compact exponent typography against the PDF page image.",
+    "solution_image": null,
+    "solution_image_url": "",
+    "solution_video_url": null,
+    "difficulty": "EASY",
+    "question_type": "SINGLE",
+    "numerical_lower_bound": null,
+    "numerical_upper_bound": null,
+    "options": [
+      {
+        "id": "3cea4c7a-ec3f-41aa-b848-ef47aac76587",
+        "option_text": "4",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": true
+      },
+      {
+        "id": "891bf22a-4316-4933-9c83-cbeee94d6fef",
+        "option_text": "3",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "ce1272de-f971-41fb-bc0f-8b275e1dd0f7",
+        "option_text": "12",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      },
+      {
+        "id": "4df00643-d6eb-4844-a9de-3abf6f960f0d",
+        "option_text": "6",
+        "image_url": "",
+        "option_image": null,
+        "is_correct": false
+      }
+    ],
+    "pyq_meta": null,
+    "created_at": "2026-12-12T16:17:07.876934Z",
+    "updated_at": "2026-12-12T16:17:07.876949Z"
+  },
+  "intended": {
+    "question_text": "If the second term of $\\left[a^{\\frac{1}{13}} + a^{-1}\\right]^{n}$ is $14a^{\\frac{5}{2}}$, find $\\frac{\\binom{n}{3}}{\\binom{n}{2}}$.",
+    "solution_text": "1. Using the general term $T_{r+1} = \\binom{n}{r} x^{n-r} y^{r}$ for $r = 1$:\n$$T_2 = \\binom{n}{1} \\left(a^{\\frac{1}{13}}\\right)^{n-1} \\left(a^{-1}\\right)^{1} = n \\cdot a^{\\frac{n-1}{13} - 1}$$\n2. Equate the coefficient to the given second term $14a^{\\frac{5}{2}}$, which gives $n = 14$.\n3. Compute the required ratio using $\\frac{\\binom{n}{3}}{\\binom{n}{2}} = \\frac{n - 2}{3}$:\n$$\\frac{\\binom{14}{3}}{\\binom{14}{2}} = \\frac{14 - 2}{3} = \\frac{12}{3} = 4$$\n4. Correct answer: Option A ($4$).",
+    "options": {
+      "A": "$4$",
+      "B": "$3$",
+      "C": "$12$",
+      "D": "$6$"
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "package_id": "DROPPER-MATH-DIFFERENTIAL-EQUATION-20",
+  "package_status": "template_pending_source_extraction",
+  "syllabus_mapping": {
+    "batch": "Dropper",
+    "subject": "Mathematics",
+    "chapter": "Differential Equation",
+    "create_new_chapter": false
+  },
+  "source": {
+    "pdf_filename": "Differential_Equation sheet.pdf",
+    "authority": "original_pdf",
+    "visual_inspection_required": true,
+    "preserve_original_wording": true,
+    "preserve_original_answer_key": true,
+    "record_page_and_original_question_number": true
+  },
+  "question_distribution": {
+    "single_correct_easy": 10,
+    "numerical_medium": 5,
+    "multiple_correct_medium": 5,
+    "total": 20
+  },
+  "question_schema": {
+    "question_id": "DE-001",
+    "metadata": {
+      "subject": "Mathematics",
+      "chapter": "Differential Equation",
+      "batch": "Dropper",
+      "topic": "",
+      "difficulty": "easy",
+      "question_type": "single_correct",
+      "source_pdf": "Differential_Equation sheet.pdf",
+      "source_page": null,
+      "source_section": "",
+      "source_question_number": ""
+    },
+    "content": {
+      "question_text": "",
+      "options": { "A": "", "B": "", "C": "", "D": "" }
+    },
+    "answer": {
+      "correct_options": [],
+      "numerical_answer": null,
+      "answer_source": "original_pdf",
+      "verification_status": "pending",
+      "discrepancy_note": null
+    },
+    "solution": {
+      "method": "",
+      "steps": [],
+      "final_answer": ""
+    },
+    "mathematics": {
+      "equation_latex": "",
+      "initial_conditions": [],
+      "solution_type": null,
+      "diagram_ids": []
+    },
+    "diagrams": [],
+    "validation": {
+      "json_valid": false,
+      "latex_valid": false,
+      "source_verified": false,
+      "answer_independently_checked": false,
+      "solution_checked_by_substitution": false,
+      "diagram_valid": null
+    }
+  },
+  "visualization_schema": {
+    "diagram_id": "DE-001-D1",
+    "diagram_type": "slope_field",
+    "equation": {
+      "expression": "",
+      "independent_variable": "x",
+      "dependent_variable": "y"
+    },
+    "coordinate_system": {
+      "x_min": -5,
+      "x_max": 5,
+      "y_min": -5,
+      "y_max": 5,
+      "show_axes": true,
+      "show_grid": true
+    },
+    "sampling": {
+      "x_points": 15,
+      "y_points": 15
+    },
+    "solution_curves": [],
+    "initial_conditions": [],
+    "rendering": {
+      "format": "svg",
+      "responsive": true,
+      "preserve_aspect_ratio": true
+    },
+    "validation": {
+      "equation_parsed": false,
+      "slope_values_valid": false,
+      "initial_conditions_satisfied": false,
+      "rendered_preview_checked": false
+    }
+  },
+  "supported_topics": [
+    "order_and_degree",
+    "formation_of_differential_equations",
+    "variable_separable_equations",
+    "homogeneous_equations",
+    "linear_differential_equations",
+    "exact_differential_equations",
+    "integrating_factors",
+    "initial_value_problems",
+    "general_and_particular_solutions",
+    "singular_solutions",
+    "clairaut_equations",
+    "bernoulli_equations",
+    "higher_order_linear_equations",
+    "auxiliary_equations",
+    "complementary_functions",
+    "particular_integrals",
+    "growth_and_decay",
+    "mixing_and_rate_applications"
+  ],
+  "visualization_policy": {
+    "diagrams_are_optional": true,
+    "do_not_force_diagrams_for_algebraic_questions": true,
+    "preferred_visualizations": [
+      "slope_field",
+      "solution_curve",
+      "family_of_curves",
+      "particular_solution_with_initial_point",
+      "growth_decay_graph",
+      "application_diagram"
+    ],
+    "preserve_original_pdf_diagrams_when_significant": true
+  },
+  "safety": {
+    "database_writes_allowed": false,
+    "question_upload_allowed": false,
+    "chapter_creation_allowed": false,
+    "production_deployment_allowed": false,
+    "require_owner_approval_before_upload": true
+  },
+  "questions": [
+    { "question_id": "DE-001", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "easy", "question_type": "single_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-002", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "easy", "question_type": "single_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-003", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "easy", "question_type": "single_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-004", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "easy", "question_type": "single_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-005", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "easy", "question_type": "single_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-006", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "easy", "question_type": "single_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-007", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "easy", "question_type": "single_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-008", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "easy", "question_type": "single_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-009", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "easy", "question_type": "single_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-010", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "easy", "question_type": "single_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-011", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "medium", "question_type": "numerical", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": {} }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-012", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "medium", "question_type": "numerical", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": {} }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-013", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "medium", "question_type": "numerical", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": {} }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-014", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "medium", "question_type": "numerical", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": {} }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-015", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "medium", "question_type": "numerical", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": {} }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-016", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "medium", "question_type": "multiple_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-017", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "medium", "question_type": "multiple_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-018", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "medium", "question_type": "multiple_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-019", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "medium", "question_type": "multiple_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } },
+    { "question_id": "DE-020", "metadata": { "subject": "Mathematics", "chapter": "Differential Equation", "batch": "Dropper", "topic": "", "difficulty": "medium", "question_type": "multiple_correct", "source_pdf": "Differential_Equation sheet.pdf", "source_page": null, "source_section": "", "source_question_number": "" }, "content": { "question_text": "", "options": { "A": "", "B": "", "C": "", "D": "" } }, "answer": { "correct_options": [], "numerical_answer": null, "answer_source": "original_pdf", "verification_status": "pending", "discrepancy_note": null }, "solution": { "method": "", "steps": [], "final_answer": "" }, "mathematics": { "equation_latex": "", "initial_conditions": [], "solution_type": null, "diagram_ids": [] }, "diagrams": [], "validation": { "json_valid": false, "latex_valid": false, "source_verified": false, "answer_independently_checked": false, "solution_checked_by_substitution": false, "diagram_valid": null } }
+  ]
+}
